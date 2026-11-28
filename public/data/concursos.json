@@ -405,21 +405,6 @@
     "localizacao": "Várias - PR"
   },
   {
-    "id": "SUZQUiAtIEluc3RpdHV0byBGZWRlcmFsIGRlIEVkdWNhw6fDo28sIENpw6puY2lhIGUgVGVjbm9sb2dpYSBkbyBQYXJhbsOhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9pZnByLXByLWFicmUtc2VsZWNhby1wYXJhLXByb2Zlc3Nvci1zdWJzdGl0dXRvLWRlLW1hdGVtYXRpY2EtZW0tY2FzY2F2ZWw=",
-    "orgao": "IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná",
-    "link": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-selecao-para-professor-substituto-de-matematica-em-cascavel",
-    "categoria": "Federal",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "27/11/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
     "id": "SUZQUiAtIEluc3RpdHV0byBGZWRlcmFsIGRvIFBhcmFuw6FodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2lmcHItYWJyZS1zZWxlY2FvLXBhcmEtcHJvZmVzc29yLXZpc2l0YW50ZS1lbS1tZWRpY2luYS10cmFkaWNpb25hbC1jaGluZXNh",
     "orgao": "IFPR - Instituto Federal do Paraná",
     "link": "https://www.pciconcursos.com.br/noticias/ifpr-abre-selecao-para-professor-visitante-em-medicina-tradicional-chinesa",
@@ -493,21 +478,6 @@
     "data_encerramento": "07/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Chopinzinho - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBDdXJpw7p2YWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jdXJpdXZhLXByLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS10ZWNuaWNvLWRlLWVuZmVybWFnZW0=",
-    "orgao": "Prefeitura de Curiúva",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curiuva-pr-abre-processo-seletivo-para-tecnico-de-enfermagem",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Curiúva",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "27/11/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Curiúva - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBGb3ogZG8gSWd1YcOndWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1mb3otZG8taWd1YWN1LXByLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9maXNzaW9uYWlzLWRhLWVkdWNhY2Fv",
@@ -673,21 +643,6 @@
     "data_encerramento": "28/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Salto do Lontra - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIFBlZHJvIGRvIElndWHDp3VodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FvLXBlZHJvLWRvLWlndWFjdS1wci1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS0xNC12YWdhcy1wYXJhLXByb2Zlc3NvcmVz",
-    "orgao": "Prefeitura de São Pedro do Iguaçu",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-pedro-do-iguacu-pr-abre-processo-seletivo-com-14-vagas-para-professores",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "São Pedro do Iguaçu",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "27/11/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "São Pedro do Iguaçu - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTw6NvIFBlZHJvIGRvIElndWHDp3VodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FvLXBlZHJvLWRvLWlndWFjdS1wci1hYnJlLXNlbGVjYW8tcGFyYS1hLWNhc2EtbGFyLW5vc3NhLXNlbmhvcmEtZGUtZmF0aW1h",
@@ -1095,21 +1050,6 @@
     "localizacao": "Antônio Prado - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBBcmFtYmFyw6lodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYXJhbWJhcmUtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLXZpZ2lhLW9wZXJhcmlvLWUtZW50cmV2aXN0YWRvcg==",
-    "orgao": "Prefeitura de Arambaré",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arambare-rs-abre-processo-seletivo-para-vigia-operario-e-entrevistador",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Arambaré",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "27/11/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Arambaré - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBCb2EgVmlzdGEgZG8gU3VsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWJvYS12aXN0YS1kby1zdWwtcnMtYWJyZS12YWdhLXBhcmEtc2VjcmV0YXJpby1kZS1lc2NvbGE=",
     "orgao": "Prefeitura de Boa Vista do Sul",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-vista-do-sul-rs-abre-vaga-para-secretario-de-escola",
@@ -1363,21 +1303,6 @@
     "data_encerramento": "14/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Porto Alegre - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBQcmVzaWRlbnRlIEx1Y2VuYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1wcmVzaWRlbnRlLWx1Y2VuYS1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtby1jYXJnby1kZS1lbmZlcm1laXJv",
-    "orgao": "Prefeitura de Presidente Lucena",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-presidente-lucena-rs-abre-processo-seletivo-para-o-cargo-de-enfermeiro",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Presidente Lucena",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "27/11/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Presidente Lucena - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTYW50byBBbnTDtG5pbyBkYSBQYXRydWxoYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1zYW50by1hbnRvbmlvLWRhLXBhdHJ1bGhhLXJzLWFicmUtc2VsZWNhby1wYXJhLW8tY2FyZ28tZGUtY3VpZGFkb3Itc29jaWFs",
@@ -1661,21 +1586,6 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "18/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
-    "id": "Q0lNUExBU0MgLSBDYW1wb3MgTm92b3NodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2NpbXBsYXNjLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1lbmdlbmhlaXJvLWFncm9ub21vLWUtbWVkaWNvLXZldGVyaW5hcmlv",
-    "orgao": "CIMPLASC - Campos Novos",
-    "link": "https://www.pciconcursos.com.br/noticias/cimplasc-sc-abre-processo-seletivo-para-engenheiro-agronomo-e-medico-veterinario",
-    "categoria": "Outros",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "27/11/2026",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -2115,21 +2025,6 @@
     "localizacao": "Concórdia - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBDb3JvbmVsIEZyZWl0YXMgZSBDw6JtYXJhIGRlIENvcm9uZWwgRnJlaXRhc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1lLWNhbWFyYS1kZS1jb3JvbmVsLWZyZWl0YXMtc2MtYW51bmNpYW0tcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1kaXZlcnNvcy1jYXJnb3M=",
-    "orgao": "Prefeitura de Coronel Freitas e Câmara de Coronel Freitas",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-e-camara-de-coronel-freitas-sc-anunciam-processo-seletivo-para-diversos-cargos",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Coronel Freitas",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "27/11/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Coronel Freitas - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBDb3JyZWlhIFBpbnRvaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWNvcnJlaWEtcGludG8tc2MtYWJyZS1jb25jdXJzby1wdWJsaWNvLW5hLWFyZWEtZGEtZWR1Y2FjYW8=",
     "orgao": "Prefeitura de Correia Pinto",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-correia-pinto-sc-abre-concurso-publico-na-area-da-educacao",
@@ -2535,21 +2430,6 @@
     "localizacao": "Nova Veneza - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBPcmxlYW5zaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLW9ybGVhbnMtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLW8tc2V0b3ItZGEtZWR1Y2FjYW8tZW0tMjAyNw==",
-    "orgao": "Prefeitura de Orleans",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-orleans-sc-abre-processo-seletivo-para-o-setor-da-educacao-em-2027",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Orleans",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "27/11/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Orleans - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBPdGFjw61saW8gQ29zdGFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtb3RhY2lsaW8tY29zdGEtc2MtYWJyZS1zZWxlY2FvLXBhcmEtcHJvZmVzc29yZXMtZGUtZWR1Y2FjYW8taW5mYW50aWwtZW0tcmVnaW1lLWRlLXBsYW50YW8=",
     "orgao": "Prefeitura de Otacílio Costa",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-otacilio-costa-sc-abre-selecao-para-professores-de-educacao-infantil-em-regime-de-plantao",
@@ -2923,21 +2803,6 @@
     "data_encerramento": "05/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Município de Rio Rufino - PR"
-  },
-  {
-    "id": "U0FNQUUgLSBTZXJ2acOnbyBBdXTDtG5vbW8gZGUgw4FndWEgZSBFc2dvdG8gZGUgTm92YSBUcmVudG9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3NhbWFlLWRlLW5vdmEtdHJlbnRvLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1vcGVyYWRvci1kZS1ldGUtZXRh",
-    "orgao": "SAMAE - Serviço Autônomo de Água e Esgoto de Nova Trento",
-    "link": "https://www.pciconcursos.com.br/noticias/samae-de-nova-trento-sc-abre-processo-seletivo-para-operador-de-ete-eta",
-    "categoria": "Outros",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "27/11/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
   },
   {
     "id": "U0FNVSAtIFNlcnZpw6dvIGRlIEF0ZW5kaW1lbnRvIE3Ds3ZlbCBkZSBVcmfDqm5jaWFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2ZhaGVjZS1zYy1hbnVuY2lhLXByb2Nlc3Nvcy1zZWxldGl2b3MtcGFyYS1vLXNhbXUtZW0tZmxvcmlhbm9wb2xpcy1lLWJsdW1lbmF1",
