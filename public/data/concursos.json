@@ -820,7 +820,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "07/12/2026",
+    "data_encerramento": "07/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Município de Pinhais - PR"
   },
@@ -1168,21 +1168,6 @@
     "data_encerramento": "16/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Erechim - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBGZWxpemh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1mZWxpei1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtZGl2ZXJzb3MtY2FyZ29z",
-    "orgao": "Prefeitura de Feliz",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-feliz-rs-abre-processo-seletivo-para-diversos-cargos",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Feliz",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Feliz - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBGbG9yZXMgZGEgQ3VuaGFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtZmxvcmVzLWRhLWN1bmhhLXJzLWFicmUtc2VsZWNhby1wYXJhLW1lZGljby1naW5lY29sb2dpc3RhLWNvbS1zYWxhcmlvLWRlLTEwMDYz",
@@ -1680,36 +1665,6 @@
     "localizacao": "Várias - PR"
   },
   {
-    "id": "RkFIRUNFIC0gRnVuZGHDp8OjbyBkZSBBcG9pbyBhbyBIRU1PU0MvQ0VQT05odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2ZhaGVjZS1zYy1hYnJlLXNlbGVjYW8tcGFyYS1hdXhpbGlhci1kZS1oaWdpZW5pemFjYW8tbm8tc2FtdS1lbS1jaGFwZWNv",
-    "orgao": "FAHECE - Fundação de Apoio ao HEMOSC/CEPON",
-    "link": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-selecao-para-auxiliar-de-higienizacao-no-samu-em-chapeco",
-    "categoria": "Outros",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
-    "id": "RkFIRUNFIC0gRnVuZGHDp8OjbyBkZSBBcG9pbyBhbyBIRU1PU0MvQ0VQT05odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2ZhaGVjZS1zYy1hYnJlLXByb2Nlc3Nvcy1zZWxldGl2b3MtcGFyYS1hdHVhY2FvLW5vLXNhbXUtZW0tdHJlcy1tdW5pY2lwaW9z",
-    "orgao": "FAHECE - Fundação de Apoio ao HEMOSC/CEPON",
-    "link": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-processos-seletivos-para-atuacao-no-samu-em-tres-municipios",
-    "categoria": "Outros",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
     "id": "RkFIRUNFIC0gRnVuZGHDp8OjbyBkZSBBcG9pbyBhbyBIRU1PU0MvQ0VQT05odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2ZhaGVjZS1zYy1hYnJlLXNlbGVjYW8tcGFyYS10ZWNuaWNvLWF1eGlsaWFyLWRlLXJlZ3VsYWNhby1tZWRpY2Etbm8tc2FtdQ==",
     "orgao": "FAHECE - Fundação de Apoio ao HEMOSC/CEPON",
     "link": "https://www.pciconcursos.com.br/noticias/fahece-sc-abre-selecao-para-tecnico-auxiliar-de-regulacao-medica-no-samu",
@@ -1751,21 +1706,6 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "22/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
-    "id": "SUZDIC0gSW5zdGl0dXRvIEZlZGVyYWwgQ2F0YXJpbmVuc2VodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2lmYy1zYy1hYnJlLXNlbGVjYW8tcGFyYS1wcm9mZXNzb3Itc3Vic3RpdHV0by1kZS1oaXN0b3JpYS1uby1jYW1wdXMtYmx1bWVuYXU=",
-    "orgao": "IFC - Instituto Federal Catarinense",
-    "link": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-selecao-para-professor-substituto-de-historia-no-campus-blumenau",
-    "categoria": "Federal",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -1890,36 +1830,6 @@
     "localizacao": "Anita Garibaldi - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBBcmFyYW5ndcOhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWFyYXJhbmd1YS1zYy1hYnJlLXByb2Nlc3Nvcy1zZWxldGl2b3MtcGFyYS1kaWZlcmVudGVzLWFyZWFz",
-    "orgao": "Prefeitura de Araranguá",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ararangua-sc-abre-processos-seletivos-para-diferentes-areas",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Araranguá",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Araranguá - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBBcnJvaW8gVHJpbnRhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWFycm9pby10cmludGEtc2MtYWJyZS1wcm9jZXNzb3Mtc2VsZXRpdm9zLWNvbS1zYWxhcmlvcy1kZS1hdGUtNzIyMQ==",
-    "orgao": "Prefeitura de Arroio Trinta",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-trinta-sc-abre-processos-seletivos-com-salarios-de-ate-7221",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Arroio Trinta",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Arroio Trinta - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBBcnZvcmVkb2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1hcnZvcmVkby1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtY2FkYXN0cm8tZGUtcmVzZXJ2YS1lbS1kaXZlcnNhcy1hcmVhcw==",
     "orgao": "Prefeitura de Arvoredo",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arvoredo-sc-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas",
@@ -2010,21 +1920,6 @@
     "localizacao": "Braço do Trombudo - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBCcnVzcXVlaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWJydXNxdWUtc2MtYWJyZS1zZWxlY2FvLWNvbS0yMC12YWdhcy1lLWNhZGFzdHJvLXJlc2VydmEtbmEtZWR1Y2FjYW8=",
-    "orgao": "Prefeitura de Brusque",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-brusque-sc-abre-selecao-com-20-vagas-e-cadastro-reserva-na-educacao",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Brusque",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Brusque - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBDYW5lbGluaGFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtY2FuZWxpbmhhLXNjLWFicmUtbm92by1jb25jdXJzby1wdWJsaWNvLXBhcmEtZGl2ZXJzb3MtY2FyZ29z",
     "orgao": "Prefeitura de Canelinha",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-canelinha-sc-abre-novo-concurso-publico-para-diversos-cargos",
@@ -2065,7 +1960,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "07/12/2026",
+    "data_encerramento": "07/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Chapecó - PR"
   },
@@ -2215,7 +2110,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "07/12/2026",
+    "data_encerramento": "14/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Lages - PR"
   },
@@ -2430,21 +2325,6 @@
     "localizacao": "São Bernardino - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIEpvYXF1aW1odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FvLWpvYXF1aW0tc2MtYWJyZS1zZWxlY2FvLXBhcmEtY2FkYXN0cm8tcmVzZXJ2YS1lbS1kaXZlcnNhcy1hcmVhcw==",
-    "orgao": "Prefeitura de São Joaquim",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joaquim-sc-abre-selecao-para-cadastro-reserva-em-diversas-areas",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "São Joaquim",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "São Joaquim - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBTw6NvIE1pZ3VlbCBkbyBPZXN0ZWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1zYW8tbWlndWVsLWRvLW9lc3RlLXNjLWFicmUtc2VsZWNhby1wYXJhLWNhZGFzdHJvLWRlLXJlc2VydmEtZW0tZGl2ZXJzYXMtYXJlYXM=",
     "orgao": "Prefeitura de São Miguel do Oeste",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-do-oeste-sc-abre-selecao-para-cadastro-de-reserva-em-diversas-areas",
@@ -2473,21 +2353,6 @@
     "data_encerramento": "09/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Saudades - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBTY2hyb2VkZXJodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2Nocm9lZGVyLXNjLWFicmUtc2VsZWNhby1wYXJhLWEtc2VjcmV0YXJpYS1tdW5pY2lwYWwtZGUtZWR1Y2FjYW8=",
-    "orgao": "Prefeitura de Schroeder",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-selecao-para-a-secretaria-municipal-de-educacao",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Schroeder",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Schroeder - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTaWRlcsOzcG9saXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2lkZXJvcG9saXMtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tNTgtdmFnYXMtcGFyYS1hLWVkdWNhY2Fv",
@@ -2548,21 +2413,6 @@
     "data_encerramento": "28/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Vargem - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBWaWRhbCBSYW1vc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS12aWRhbC1yYW1vcy1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtY2FkYXN0cm8tZGUtcmVzZXJ2YQ==",
-    "orgao": "Prefeitura de Vidal Ramos",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vidal-ramos-sc-abre-processo-seletivo-para-cadastro-de-reserva",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Vidal Ramos",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "06/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Vidal Ramos - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBYYW54ZXLDqmh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS14YW54ZXJlLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9mZXNzb3Jlcy1jb20tc2FsYXJpb3MtZGUtYXRlLTUwNTM=",
