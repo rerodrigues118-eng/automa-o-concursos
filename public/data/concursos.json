@@ -1260,6 +1260,21 @@
     "localizacao": "Flores da Cunha - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBIZXJ2ZWlyYXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtaGVydmVpcmFzLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9maXNzaW9uYWlzLWRhLWVkdWNhY2FvLWNvbS0yNy12YWdhcw==",
+    "orgao": "Prefeitura de Herveiras",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-herveiras-rs-abre-processo-seletivo-para-profissionais-da-educacao-com-27-vagas",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Herveiras",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "21/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Herveiras - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBJYmlyYWlhcmFzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWliaXJhaWFyYXMtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tMy12YWdhcy1wYXJhLW1vdG9yaXN0YQ==",
     "orgao": "Prefeitura de Ibiraiaras",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ibiraiaras-rs-abre-processo-seletivo-com-3-vagas-para-motorista",
@@ -1680,6 +1695,51 @@
     "localizacao": "Várias - PR"
   },
   {
+    "id": "VUZQZWwgLSBVbml2ZXJzaWRhZGUgRmVkZXJhbCBkZSBQZWxvdGFzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy91ZnBlbC1ycy1hYnJlLXNlbGVjYW8tcGFyYS1wcm9mZXNzb3ItdmlzaXRhbnRlLWNvbS1yZW11bmVyYWNhby1kZS1hdGUtMjQ4MDI=",
+    "orgao": "UFPel - Universidade Federal de Pelotas",
+    "link": "https://www.pciconcursos.com.br/noticias/ufpel-rs-abre-selecao-para-professor-visitante-com-remuneracao-de-ate-24802",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "15/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "VUZQZWwgLSBVbml2ZXJzaWRhZGUgRmVkZXJhbCBkZSBQZWxvdGFzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy91ZnBlbC1ycy1vZmVyZWNlLXZhZ2EtcGFyYS1wcm9mZXNzb3ItdmlzaXRhbnRlLW5hLWFyZWEtZGUtZmlsb3NvZmlhLWNvbS1nYW5ob3MtZGUtYXRlLTI0ODAy",
+    "orgao": "UFPel - Universidade Federal de Pelotas",
+    "link": "https://www.pciconcursos.com.br/noticias/ufpel-rs-oferece-vaga-para-professor-visitante-na-area-de-filosofia-com-ganhos-de-ate-24802",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "15/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "VUZQZWwgLSBVbml2ZXJzaWRhZGUgRmVkZXJhbCBkZSBQZWxvdGFzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy91ZnBlbC1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtcHJvZmVzc29yLXZpc2l0YW50ZS1jb20tc2FsYXJpby1kZS1hdGUtMjQ4MDI=",
+    "orgao": "UFPel - Universidade Federal de Pelotas",
+    "link": "https://www.pciconcursos.com.br/noticias/ufpel-rs-abre-processo-seletivo-para-professor-visitante-com-salario-de-ate-24802",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "15/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
     "id": "VUZSR1MgLSBVbml2ZXJzaWRhZGUgRmVkZXJhbCBkbyBSaW8gR3JhbmRlIGRvIFN1bGh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvdWZyZ3MtcnMtYWJyZS1jb25jdXJzby1wdWJsaWNvLWNvbS0yNS12YWdhcy1wYXJhLXByb2Zlc3NvcmVzLWRvLW1hZ2lzdGVyaW8tc3VwZXJpb3I=",
     "orgao": "UFRGS - Universidade Federal do Rio Grande do Sul",
     "link": "https://www.pciconcursos.com.br/noticias/ufrgs-rs-abre-concurso-publico-com-25-vagas-para-professores-do-magisterio-superior",
@@ -1766,6 +1826,21 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "18/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "Q0lTQU1BIC0gQ29uc8OzcmNpbyBJbnRlcm11bmljaXBhbCBTZXJyYSBDYXRhcmluZW5zZWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvY2lzYW1hLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1uaXZlaXMtZnVuZGFtZW50YWwtZS1tZWRpby1jb20tNC12YWdhcy1pbWVkaWF0YXM=",
+    "orgao": "CISAMA - Consórcio Intermunicipal Serra Catarinense",
+    "link": "https://www.pciconcursos.com.br/noticias/cisama-sc-abre-processo-seletivo-para-niveis-fundamental-e-medio-com-4-vagas-imediatas",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "16/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -2308,6 +2383,21 @@
     "data_encerramento": "16/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Lajeado Grande - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBMZW9iZXJ0byBMZWFsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWxlb2JlcnRvLWxlYWwtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tc2FsYXJpb3MtZGUtYXRlLTczNTI=",
+    "orgao": "Prefeitura de Leoberto Leal",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-leoberto-leal-sc-abre-processo-seletivo-com-salarios-de-ate-7352",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Leoberto Leal",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "18/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Leoberto Leal - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBNYWpvciBHZXJjaW5vaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLW1ham9yLWdlcmNpbm8tc2MtYWJyZS1jb25jdXJzby1wdWJsaWNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtNTAwMA==",
