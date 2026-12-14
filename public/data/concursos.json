@@ -600,21 +600,6 @@
     "localizacao": "Goioxim - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBMYXJhbmphbGh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1sYXJhbmphbC1wci1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS0yNy12YWdhcy1uYS1hcmVhLWRhLWVkdWNhY2Fv",
-    "orgao": "Prefeitura de Laranjal",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-laranjal-pr-abre-processo-seletivo-com-27-vagas-na-area-da-educacao",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Laranjal",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "13/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Laranjal - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBNYXRlbMOibmRpYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1tYXRlbGFuZGlhLXByLWFicmUtc2VsZWNhby1jb20tMTQtdmFnYXMtZS1zYWxhcmlvcy1kZS1hdGUtNzEwOA==",
     "orgao": "Prefeitura de Matelândia",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-matelandia-pr-abre-selecao-com-14-vagas-e-salarios-de-ate-7108",
@@ -805,7 +790,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "14/12/2026",
+    "data_encerramento": "11/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "São José dos Pinhais - PR"
   },
@@ -940,7 +925,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "14/12/2026",
+    "data_encerramento": "04/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -955,7 +940,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "14/12/2026",
+    "data_encerramento": "15/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -1603,6 +1588,36 @@
     "data_encerramento": "23/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Tucunduva - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBUdW5hc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS10dW5hcy1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtY2FkYXN0cm8tcmVzZXJ2YS1kZS1wcm9mZXNzb3Jlcw==",
+    "orgao": "Prefeitura de Tunas",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tunas-rs-abre-processo-seletivo-para-cadastro-reserva-de-professores",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Tunas",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "15/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Tunas - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBUdW5hc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS10dW5hcy1ycy1hbnVuY2lhLXNlbGVjYW8tcGFyYS1jYWRhc3Ryby1yZXNlcnZhLWRlLW1vbml0b3ItZXNjb2xhci1jb20tc2FsYXJpby1kZS0xNTkw",
+    "orgao": "Prefeitura de Tunas",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tunas-rs-anuncia-selecao-para-cadastro-reserva-de-monitor-escolar-com-salario-de-1590",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Tunas",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "15/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Tunas - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBWZXJhIENydXogZSBDw6JtYXJhIGRlIFZlcmVhZG9yZXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZS1jYW1hcmEtZGUtdmVyYS1jcnV6LXJzLWFicmVtLWNvbmN1cnNvLWNvbS0zMC12YWdhcy1lLXNhbGFyaW9zLWRlLWF0ZS04NDg3",
@@ -2575,7 +2590,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "14/12/2026",
+    "data_encerramento": "14/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Riqueza - PR"
   },
@@ -2680,7 +2695,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "14/12/2026",
+    "data_encerramento": "03/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Serra Alta - PR"
   },
@@ -2800,7 +2815,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "14/12/2026",
+    "data_encerramento": "04/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Videira - PR"
   },
@@ -2830,7 +2845,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "14/12/2026",
+    "data_encerramento": "14/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Município de Riqueza - PR"
   },
@@ -2860,7 +2875,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "14/12/2026",
+    "data_encerramento": "15/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
