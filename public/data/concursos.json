@@ -435,6 +435,21 @@
     "localizacao": "Quatro Barras - PR"
   },
   {
+    "id": "Q0lNVkFQIC0gQ29uc8OzcmNpbyBJbnRlcm11bmljaXBhbCBNdWx0aWZpbmFsaXTDoXJpbyBWYWxlIGRvIFBpcXVpcmlodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2NpbXZhcC1wci1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS1zYWxhcmlvcy1kZS1hdGUtNTM0MC1lLWluc2NyaWNvZXMtZ3JhdHVpdGFz",
+    "orgao": "CIMVAP - Consórcio Intermunicipal Multifinalitário Vale do Piquiri",
+    "link": "https://www.pciconcursos.com.br/noticias/cimvap-pr-abre-processo-seletivo-com-salarios-de-ate-5340-e-inscricoes-gratuitas",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "14/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
     "id": "SUZQUiAtIEluc3RpdHV0byBGZWRlcmFsIGRlIEVkdWNhw6fDo28sIENpw6puY2lhIGUgVGVjbm9sb2dpYSBkbyBQYXJhbsOhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9pZnByLXByLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9mZXNzb3Itc3Vic3RpdHV0by1kZS1lbmdlbmhhcmlhLWRlLXBlc2NhLWUtYXJlYXMtYWZpbnM=",
     "orgao": "IFPR - Instituto Federal de Educação, Ciência e Tecnologia do Paraná",
     "link": "https://www.pciconcursos.com.br/noticias/ifpr-pr-abre-processo-seletivo-para-professor-substituto-de-engenharia-de-pesca-e-areas-afins",
@@ -675,6 +690,21 @@
     "localizacao": "Itaguajé - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBKZXN1w610YXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtamVzdWl0YXMtcHItYWJyZS1jb25jdXJzby1wdWJsaWNvLWNvbS0zNC12YWdhcy1lLXNhbGFyaW9zLWRlLWF0ZS0xNTU3NA==",
+    "orgao": "Prefeitura de Jesuítas",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jesuitas-pr-abre-concurso-publico-com-34-vagas-e-salarios-de-ate-15574",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Jesuítas",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "21/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Jesuítas - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBMYXJhbmphbGh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1sYXJhbmphbC1wci1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS0yNy12YWdhcy1uYS1hcmVhLWRhLWVkdWNhY2Fv",
     "orgao": "Prefeitura de Laranjal",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-laranjal-pr-abre-processo-seletivo-com-27-vagas-na-area-da-educacao",
@@ -718,6 +748,21 @@
     "data_encerramento": "18/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Matelândia - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBNb3JlaXJhIFNhbGVzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLW1vcmVpcmEtc2FsZXMtcHItYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tdmFnYXMtcGFyYS1wcm9mZXNzb3Jlcw==",
+    "orgao": "Prefeitura de Moreira Sales",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-moreira-sales-pr-abre-processo-seletivo-com-vagas-para-professores",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Moreira Sales",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "18/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Moreira Sales - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBQYWnDp2FuZHVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtcGFpY2FuZHUtcHItYWJyZS1jb25jdXJzby1wdWJsaWNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtNzY0Mw==",
@@ -1095,6 +1140,36 @@
     "localizacao": "Várias - PR"
   },
   {
+    "id": "SUZGYXIgLSBJbnN0aXR1dG8gRmVkZXJhbCBkZSBFZHVjYcOnw6NvLCBDacOqbmNpYSBlIFRlY25vbG9naWEgRmFycm91cGlsaGFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2lmZmFyLXJzLWFicmUtc2VsZWNhby1wYXJhLXByb2Zlc3NvcmVzLXN1YnN0aXR1dG9zLW5vLWNhbXB1cy1hbGVncmV0ZQ==",
+    "orgao": "IFFar - Instituto Federal de Educação, Ciência e Tecnologia Farroupilha",
+    "link": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-selecao-para-professores-substitutos-no-campus-alegrete",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "22/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "SUZGYXIgLSBJbnN0aXR1dG8gRmVkZXJhbCBGYXJyb3VwaWxoYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvaWZmYXItcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLXByb2Zlc3Nvci1zdWJzdGl0dXRvLWRlLWFkbWluaXN0cmFjYW8tZW0tZnJlZGVyaWNvLXdlc3RwaGFsZW4=",
+    "orgao": "IFFar - Instituto Federal Farroupilha",
+    "link": "https://www.pciconcursos.com.br/noticias/iffar-rs-abre-processo-seletivo-para-professor-substituto-de-administracao-em-frederico-westphalen",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "28/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
     "id": "SUZSUyAtIEluc3RpdHV0byBGZWRlcmFsIGRlIEVkdWNhw6fDo28sIENpw6puY2lhIGUgVGVjbm9sb2dpYSBkbyBSaW8gR3JhbmRlIGRvIFN1bGh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvaWZycy1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtcHJvZmVzc29yLXN1YnN0aXR1dG8tZGUtaW5mb3JtYXRpY2E=",
     "orgao": "IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul",
     "link": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-processo-seletivo-para-professor-substituto-de-informatica",
@@ -1410,6 +1485,21 @@
     "localizacao": "Flores da Cunha - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBGb3JxdWV0aW5oYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1mb3JxdWV0aW5oYS1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtaW5zdHJ1dG9yLWRlLWF0aXZpZGFkZXMtZmlzaWNhcw==",
+    "orgao": "Prefeitura de Forquetinha",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-forquetinha-rs-abre-processo-seletivo-para-instrutor-de-atividades-fisicas",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Forquetinha",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "24/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Forquetinha - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBIZXJ2ZWlyYXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtaGVydmVpcmFzLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9maXNzaW9uYWlzLWRhLWVkdWNhY2FvLWNvbS0yNy12YWdhcw==",
     "orgao": "Prefeitura de Herveiras",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-herveiras-rs-abre-processo-seletivo-para-profissionais-da-educacao-com-27-vagas",
@@ -1483,6 +1573,21 @@
     "data_encerramento": "21/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Imigrante - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBNYXF1aW7DqWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1tYXF1aW5lLXJzLWFicmUtc2VsZWNhby1wYXJhLXBzaWNvcGVkYWdvZ28tY29tLWZvcm1hY2FvLWRlLWNhZGFzdHJvLXJlc2VydmE=",
+    "orgao": "Prefeitura de Maquiné",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maquine-rs-abre-selecao-para-psicopedagogo-com-formacao-de-cadastro-reserva",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Maquiné",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "21/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Maquiné - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBQYWxtYXJlcyBkbyBTdWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtcGFsbWFyZXMtZG8tc3VsLXJzLWFicmUtc2VsZWNhby1wYXJhLXRlY25pY28tZGUtZW5mZXJtYWdlbS12YWNpbmFkb3I=",
@@ -1588,6 +1693,21 @@
     "data_encerramento": "21/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Rio dos - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBTYW50YSBWaXTDs3JpYSBkbyBQYWxtYXJodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FudGEtdml0b3JpYS1kby1wYWxtYXItcnMtYWJyZS1zZWxlY2FvLXBhcmEtY2FkYXN0cm8tcmVzZXJ2YS1lLWNvbnRyYXRhY29lcy10ZW1wb3Jhcmlhcw==",
+    "orgao": "Prefeitura de Santa Vitória do Palmar",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-vitoria-do-palmar-rs-abre-selecao-para-cadastro-reserva-e-contratacoes-temporarias",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Santa Vitória do Palmar",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "17/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Santa Vitória do Palmar - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTYW50YW5hIGRhIEJvYSBWaXN0YWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1zYW50YW5hLWRhLWJvYS12aXN0YS1ycy1hYnJlLWNvbmN1cnNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtMTU0NDI=",
@@ -1783,6 +1903,21 @@
     "data_encerramento": "07/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Vera Cruz - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBWZXJhbsOzcG9saXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtdmVyYW5vcG9saXMtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLWFyZWEtZGEtZWR1Y2FjYW8=",
+    "orgao": "Prefeitura de Veranópolis",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-veranopolis-rs-abre-processo-seletivo-para-area-da-educacao",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Veranópolis",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "17/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Veranópolis - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBWaWxhIEZsb3Jlc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS12aWxhLWZsb3Jlcy1ycy1hYnJlLWNvbmN1cnNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtOTc3OA==",
@@ -1991,6 +2126,21 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "04/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "RkVCRSAtIEZ1bmRhw6fDo28gRWR1Y2FjaW9uYWwgZGUgQnJ1c3F1ZWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvZmViZS1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtby1jYXJnby1kZS1vcmllbnRhZG9yLXBlZGFnb2dpY28tbm8tY29sZWdpby11bml2ZXJzaXRhcmlv",
+    "orgao": "FEBE - Fundação Educacional de Brusque",
+    "link": "https://www.pciconcursos.com.br/noticias/febe-sc-abre-processo-seletivo-para-o-cargo-de-orientador-pedagogico-no-colegio-universitario",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "06/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -2430,6 +2580,36 @@
     "localizacao": "Itapema - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBJdGFwb8OhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWl0YXBvYS1zYy1hYnJlLXNlbGVjYW8tcGFyYS1tZWRpY28tY29tLXNhbGFyaW8tc3VwZXJpb3ItYS0xNi1taWw=",
+    "orgao": "Prefeitura de Itapoá",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapoa-sc-abre-selecao-para-medico-com-salario-superior-a-16-mil",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Itapoá",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "03/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Itapoá - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBJdGFwb8OhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWl0YXBvYS1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtZm9ub2F1ZGlvbG9nby1jb20tc2FsYXJpby1zdXBlcmlvci1hLTgtbWls",
+    "orgao": "Prefeitura de Itapoá",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapoa-sc-abre-processo-seletivo-para-fonoaudiologo-com-salario-superior-a-8-mil",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Itapoá",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "03/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Itapoá - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBKYWNpbnRvIE1hY2hhZG9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL211bmljaXBpby1kZS1qYWNpbnRvLW1hY2hhZG8tc2MtYWJyZS00LXByb2Nlc3Nvcy1zZWxldGl2b3MtY29tLTk0LXZhZ2FzLWUtc2FsYXJpb3MtZGUtYXRlLTE2LW1pbA==",
     "orgao": "Prefeitura de Jacinto Machado",
     "link": "https://www.pciconcursos.com.br/noticias/municipio-de-jacinto-machado-sc-abre-4-processos-seletivos-com-94-vagas-e-salarios-de-ate-16-mil",
@@ -2683,6 +2863,21 @@
     "data_encerramento": "11/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Princesa - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBSYW5jaG8gUXVlaW1hZG9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtcmFuY2hvLXF1ZWltYWRvLXNjLWFicmUtc2VsZWNhby1wYXJhLWNvbmR1dG9yLWRlLWFtYnVsYW5jaWE=",
+    "orgao": "Prefeitura de Rancho Queimado",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rancho-queimado-sc-abre-selecao-para-condutor-de-ambulancia",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Rancho Queimado",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "17/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Rancho Queimado - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBSaXF1ZXphaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXJpcXVlemEtc2MtYWJyZS1jb25jdXJzby1jb20tc2FsYXJpb3MtZGUtYXRlLTc2MDI=",
@@ -3071,6 +3266,36 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "02/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Contestado - PR"
+  },
+  {
+    "id": "VU5DIC0gVW5pdmVyc2lkYWRlIGRvIENvbnRlc3RhZG9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3VuaXZlcnNpZGFkZS1kby1jb250ZXN0YWRvLXNjLWFicmUtcHJvY2Vzc29zLXNlbGV0aXZvcy1wYXJhLXByb2Zlc3NvcmVzLWVtLW1hZnJhLWUtY2Fub2luaGFz",
+    "orgao": "UNC - Universidade do Contestado",
+    "link": "https://www.pciconcursos.com.br/noticias/universidade-do-contestado-sc-abre-processos-seletivos-para-professores-em-mafra-e-canoinhas",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Contestado",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "01/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Contestado - PR"
+  },
+  {
+    "id": "VU5DIC0gVW5pdmVyc2lkYWRlIGRvIENvbnRlc3RhZG9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3VuYy1zYy1hYnJlLXZhZ2EtcGFyYS1hdXhpbGlhci1kZS1zZXJ2aWNvcy1nZXJhaXMtY29tLXNhbGFyaW8tZGUtMjI0NQ==",
+    "orgao": "UNC - Universidade do Contestado",
+    "link": "https://www.pciconcursos.com.br/noticias/unc-sc-abre-vaga-para-auxiliar-de-servicos-gerais-com-salario-de-2245",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Contestado",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "31/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Contestado - PR"
   },
