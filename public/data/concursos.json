@@ -1005,6 +1005,21 @@
     "localizacao": "Várias - PR"
   },
   {
+    "id": "U2VjcmV0YXJpYSBNdW5pY2lwYWwgZGUgRWR1Y2HDp8OjbyBkZSBJdGFpcHVsw6JuZGlhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWl0YWlwdWxhbmRpYS1wci1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtcHJvZmVzc29yZXMtY29tLXNhbGFyaW9zLWRlLWF0ZS01MTQz",
+    "orgao": "Secretaria Municipal de Educação de Itaipulândia",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaipulandia-pr-abre-processo-seletivo-para-professores-com-salarios-de-ate-5143",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "18/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
     "id": "VU5JTEEgLSBVbml2ZXJzaWRhZGUgRmVkZXJhbCBkYSBJbnRlZ3Jhw6fDo28gTGF0aW5vLUFtZXJpY2FuYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvdW5pbGEtcHItYWJyZS1jb25jdXJzby1wdWJsaWNvLXVuaWZpY2Fkby1wYXJhLXByb2Zlc3NvcmVzLWRvLW1hZ2lzdGVyaW8tc3VwZXJpb3I=",
     "orgao": "UNILA - Universidade Federal da Integração Latino-Americana",
     "link": "https://www.pciconcursos.com.br/noticias/unila-pr-abre-concurso-publico-unificado-para-professores-do-magisterio-superior",
@@ -1031,6 +1046,21 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "20/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "RkhTVEUgLSBGdW5kYcOnw6NvIEhvc3BpdGFsYXIgU2FudGEgVGVyZXppbmhhIGRlIEVyZWNoaW1odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2Z1bmRhY2FvLWhvc3BpdGFsYXItc2FudGEtdGVyZXppbmhhLWRlLWVyZWNoaW0tcnMtYWJyZS1zZWxlY2FvLXBhcmEtY2FkYXN0cm8tcmVzZXJ2YS1lLXByZWVuY2hpbWVudG8taW1lZGlhdG8=",
+    "orgao": "FHSTE - Fundação Hospitalar Santa Terezinha de Erechim",
+    "link": "https://www.pciconcursos.com.br/noticias/fundacao-hospitalar-santa-terezinha-de-erechim-rs-abre-selecao-para-cadastro-reserva-e-preenchimento-imediato",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -1648,6 +1678,21 @@
     "data_encerramento": "08/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Santo Cristo - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIFNlYmFzdGnDo28gZG8gQ2HDrWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1zYW8tc2ViYXN0aWFvLWRvLWNhaS1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtZmlzY2FsLW11bmljaXBhbA==",
+    "orgao": "Prefeitura de São Sebastião do Caí",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sebastiao-do-cai-rs-abre-processo-seletivo-para-fiscal-municipal",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "São Sebastião do Caí",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "17/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "São Sebastião do Caí - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTYXB1Y2FpYSBkbyBTdWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FwdWNhaWEtZG8tc3VsLXJzLWFicmUtY29uY3Vyc28tY29tLTE1LXZhZ2FzLXBhcmEtZ3VhcmRhLW11bmljaXBhbA==",
