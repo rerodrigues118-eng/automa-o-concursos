@@ -750,9 +750,9 @@
     "localizacao": "Laranjal - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBNYWxsZXRodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtbWFsbGV0LXByLWFicmUtc2VsZWNhby1wYXJhLWFzc2lzdGVudGUtc29jaWFsLWNvbS1zYWxhcmlvLWRlLTU1MDE=",
+    "id": "UHJlZmVpdHVyYSBkZSBNYWxsZXRodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtbWFsbGV0LXByLWFicmUtc2VsZWNhby1wYXJhLWFzc2lzdGVudGUtc29jaWFsLWNvbS1zYWxhcmlvLWRlLTUwNTE=",
     "orgao": "Prefeitura de Mallet",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mallet-pr-abre-selecao-para-assistente-social-com-salario-de-5501",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mallet-pr-abre-selecao-para-assistente-social-com-salario-de-5051",
     "categoria": "Administrativo",
     "uf": "PR",
     "cidade": "Mallet",
@@ -928,6 +928,21 @@
     "data_encerramento": "20/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "São João do Caiuá - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIEpvw6NvIGRvIFRyaXVuZm9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FvLWpvYW8tZG8tdHJpdW5mby1wci1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtc2F1ZGUtY29tLXNhbGFyaW9zLWRlLWF0ZS01Nzk0",
+    "orgao": "Prefeitura de São João do Triunfo",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-triunfo-pr-abre-processo-seletivo-para-saude-com-salarios-de-ate-5794",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "São João do Triunfo",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "24/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "São João do Triunfo - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTw6NvIEpvcmdlIGRvIEl2YcOtaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXNhby1qb3JnZS1kby1pdmFpLXByLWFicmUtY29uY3Vyc28tcHVibGljby1jb20tc2FsYXJpb3MtZGUtYXRlLTEwMzE0",
@@ -1245,6 +1260,21 @@
     "localizacao": "Várias - PR"
   },
   {
+    "id": "SUZSUyAtIEluc3RpdHV0byBGZWRlcmFsIGRlIEVkdWNhw6fDo28sIENpw6puY2lhIGUgVGVjbm9sb2dpYSBkbyBSaW8gR3JhbmRlIGRvIFN1bGh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvaWZycy1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtZG9jZW50ZS1lbS12ZXJhbm9wb2xpcw==",
+    "orgao": "IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul",
+    "link": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-processo-seletivo-para-docente-em-veranopolis",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "10/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
     "id": "SVBSRUMgLSBJbnN0aXR1dG8gZGUgUHJldmlkw6puY2lhIGRvcyBTZXJ2aWRvcmVzIFDDumJsaWNvcyBNdW5pY2lwYWlzIGRlIENhY2hvZWlyaW5oYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvaXByZWMtZGUtY2FjaG9laXJpbmhhLXJzLWFicmUtY29uY3Vyc28tcGFyYS1hZ2VudGUtcHJldmlkZW5jaWFyaW8=",
     "orgao": "IPREC - Instituto de Previdência dos Servidores Públicos Municipais de Cachoeirinha",
     "link": "https://www.pciconcursos.com.br/noticias/iprec-de-cachoeirinha-rs-abre-concurso-para-agente-previdenciario",
@@ -1318,6 +1348,21 @@
     "data_encerramento": "23/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Arambaré - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBBcnJvaW8gZG8gUGFkcmVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYXJyb2lvLWRvLXBhZHJlLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1lbmZlcm1laXJv",
+    "orgao": "Prefeitura de Arroio do Padre",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-padre-rs-abre-processo-seletivo-para-enfermeiro",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Arroio do Padre",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "29/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Arroio do Padre - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBCcm9jaGllcmh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1icm9jaGllci1ycy1hYnJlLXZhZ2FzLXBhcmEtYXV4aWxpYXItZGUtc2Vydmljb3MtZXNjb2xhcmVz",
@@ -2145,6 +2190,21 @@
     "localizacao": "Várias - PR"
   },
   {
+    "id": "RkFNQVQgLSBGdW5kYcOnw6NvIGRvIE1laW8gQW1iaWVudGUgZGUgVGlqdWNhc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvZmFtYXQtc2MtYWJyZS1jb25jdXJzby1wdWJsaWNvLWUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9maXNzaW9uYWlzLWRlLW5pdmVsLXN1cGVyaW9yLWNvbS1pbmljaWFpcy1kZS0yNzg2",
+    "orgao": "FAMAT - Fundação do Meio Ambiente de Tijucas",
+    "link": "https://www.pciconcursos.com.br/noticias/famat-sc-abre-concurso-publico-e-processo-seletivo-para-profissionais-de-nivel-superior-com-iniciais-de-2786",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "28/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
     "id": "RkVCRSAtIEZ1bmRhw6fDo28gRWR1Y2FjaW9uYWwgZGUgQnJ1c3F1ZWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvZmViZS1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtY2FyZ28tZGUtbml2ZWwtc3VwZXJpb3I=",
     "orgao": "FEBE - Fundação Educacional de Brusque",
     "link": "https://www.pciconcursos.com.br/noticias/febe-sc-abre-processo-seletivo-para-cargo-de-nivel-superior",
@@ -2895,6 +2955,21 @@
     "localizacao": "Planalto Alegre - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBQb250ZSBBbHRhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXBvbnRlLWFsdGEtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLXByb2Zlc3NvcmVzLWNvbS1zYWxhcmlvcy1kZS0zODQy",
+    "orgao": "Prefeitura de Ponte Alta",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-alta-sc-abre-processo-seletivo-para-professores-com-salarios-de-3842",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Ponte Alta",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "07/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Ponte Alta - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBQb250ZSBTZXJyYWRhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXBvbnRlLXNlcnJhZGEtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLWNhZGFzdHJvLXJlc2VydmEtY29tLXNhbGFyaW9zLWRlLWF0ZS0yMDE0Mg==",
     "orgao": "Prefeitura de Ponte Serrada",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-serrada-sc-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-20142",
@@ -3030,6 +3105,21 @@
     "localizacao": "São Bernardino - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIEpvw6NvIGRvIEl0YXBlcmnDumh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1zYW8tam9hby1kby1pdGFwZXJpdS1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS0xNjEtdmFnYXMtZS1jYWRhc3Ryby1kZS1yZXNlcnZh",
+    "orgao": "Prefeitura de São João do Itaperiú",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-itaperiu-sc-abre-processo-seletivo-com-161-vagas-e-cadastro-de-reserva",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "São João do Itaperiú",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "20/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "São João do Itaperiú - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBTw6NvIE1hcnRpbmhvaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXNhby1tYXJ0aW5oby1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtY2FkYXN0cm8tZGUtcmVzZXJ2YS1lbS1kaXZlcnNhcy1hcmVhcw==",
     "orgao": "Prefeitura de São Martinho",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-martinho-sc-abre-processo-seletivo-para-cadastro-de-reserva-em-diversas-areas",
@@ -3058,6 +3148,21 @@
     "data_encerramento": "12/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Saudades - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBTY2hyb2VkZXJodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2Nocm9lZGVyLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS0yMy12YWdhcy1uYS1lZHVjYWNhbw==",
+    "orgao": "Prefeitura de Schroeder",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-schroeder-sc-abre-processo-seletivo-para-23-vagas-na-educacao",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Schroeder",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "12/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Schroeder - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTZXJyYSBBbHRhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXNlcnJhLWFsdGEtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLTE0LXZhZ2FzLWUtY2FkYXN0cm8tcmVzZXJ2YQ==",
@@ -3103,6 +3208,21 @@
     "data_encerramento": "05/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Tijucas - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBUcm9tYnVkbyBDZW50cmFsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXRyb21idWRvLWNlbnRyYWwtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1uYS1hcmVhLWRhLWVkdWNhY2Fv",
+    "orgao": "Prefeitura de Trombudo Central",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-trombudo-central-sc-abre-processo-seletivo-na-area-da-educacao",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Trombudo Central",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Trombudo Central - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBUdXJ2b2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS10dXJ2by1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS1zYWxhcmlvcy1kZS1hdGUtMzgwOQ==",
@@ -3178,6 +3298,21 @@
     "data_encerramento": "04/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Videira - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBYYXZhbnRpbmFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUteGF2YW50aW5hLXNjLWFicmUtc2VsZWNhby1wYXJhLWF1eGlsaWFyLWRlLW9kb250b2xvZ28tY29tLXNhbGFyaW9zLWRlLWF0ZS0zMDYw",
+    "orgao": "Prefeitura de Xavantina",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-xavantina-sc-abre-selecao-para-auxiliar-de-odontologo-com-salarios-de-ate-3060",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Xavantina",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "21/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Xavantina - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkbyBNdW5pY8OtcGlvIGRlIFJpcXVlemFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtcmlxdWV6YS1zYy1hYnJlLXByb2Nlc3Nvcy1zZWxldGl2b3MtcGFyYS1lZHVjYWNhby1lLXNhdWRl",
