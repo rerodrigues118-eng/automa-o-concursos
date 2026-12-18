@@ -375,9 +375,9 @@
     "localizacao": "Brasil"
   },
   {
-    "id": "QVBTIC0gQXNzb2NpYcOnw6NvIGRhcyBQaW9uZWlyYXMgU29jaWFpc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvYXNzb2NpYWNhby1kYXMtcGlvbmVpcmFzLXNvY2lhaXMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLWFuYWxpc3RhLWRlLXRlY25vbG9naWEtZGEtaW5mb3JtYWNhbw==",
-    "orgao": "APS - Associação das Pioneiras Sociais",
-    "link": "https://www.pciconcursos.com.br/noticias/associacao-das-pioneiras-sociais-abre-processo-seletivo-para-analista-de-tecnologia-da-informacao",
+    "id": "TWFyaW5oYSBkbyBCcmFzaWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL21hcmluaGEtZG8tYnJhc2lsLXNzcG0tYWJyZS1jb25jdXJzby1jb20tMTAwMC12YWdhcy1wYXJhLWVzY29sYXMtZGUtYXByZW5kaXplcy1tYXJpbmhlaXJvcw==",
+    "orgao": "Marinha do Brasil",
+    "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-sspm-abre-concurso-com-1000-vagas-para-escolas-de-aprendizes-marinheiros",
     "categoria": "Federal",
     "uf": "BR",
     "cidade": "Várias",
@@ -385,7 +385,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "17/12/2026",
+    "data_encerramento": "24/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "Brasil"
   },
@@ -685,7 +685,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "18/12/2026",
+    "data_encerramento": "14/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Itaguajé - PR"
   },
@@ -808,21 +808,6 @@
     "data_encerramento": "27/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Palmital - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBQaW5oYWzDo29odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtcGluaGFsYW8tcHItYWJyZS1zZWxlY2FvLWNvbS1zYWxhcmlvcy1kZS1hdGUtNDQ0MQ==",
-    "orgao": "Prefeitura de Pinhalão",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pinhalao-pr-abre-selecao-com-salarios-de-ate-4441",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Pinhalão",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "17/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Pinhalão - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBQaXJhcXVhcmFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtcGlyYXF1YXJhLXByLWFicmUtY29uY3Vyc28tY29tLTUwLXZhZ2FzLXBhcmEtcHJvZmVzc29yZXM=",
@@ -990,21 +975,6 @@
     "localizacao": "Município de Pinhais - PR"
   },
   {
-    "id": "U0JNRyBTLkEuIC0gVGVybWluYWlzIEHDqXJlb3MgZGUgTWFyaW5nw6FodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3NibWctc2EtcHItYWJyZS1jb25jdXJzby1wdWJsaWNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtOS05LW1pbC1tYWlzLWJlbmVmaWNpb3M=",
-    "orgao": "SBMG S.A. - Terminais Aéreos de Maringá",
-    "link": "https://www.pciconcursos.com.br/noticias/sbmg-sa-pr-abre-concurso-publico-com-salarios-de-ate-9-9-mil-mais-beneficios",
-    "categoria": "Outros",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "17/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
     "id": "U2VjcmV0YXJpYSBNdW5pY2lwYWwgZGUgRWR1Y2HDp8OjbyBkZSBJdGFpcHVsw6JuZGlhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWl0YWlwdWxhbmRpYS1wci1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtcHJvZmVzc29yZXMtY29tLXNhbGFyaW9zLWRlLWF0ZS01MTQz",
     "orgao": "Secretaria Municipal de Educação de Itaipulândia",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itaipulandia-pr-abre-processo-seletivo-para-professores-com-salarios-de-ate-5143",
@@ -1015,7 +985,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "18/12/2026",
+    "data_encerramento": "04/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -1650,21 +1620,6 @@
     "localizacao": "Rio dos - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBTYW50YSBWaXTDs3JpYSBkbyBQYWxtYXJodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FudGEtdml0b3JpYS1kby1wYWxtYXItcnMtYWJyZS1zZWxlY2FvLXBhcmEtY2FkYXN0cm8tcmVzZXJ2YS1lLWNvbnRyYXRhY29lcy10ZW1wb3Jhcmlhcw==",
-    "orgao": "Prefeitura de Santa Vitória do Palmar",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-vitoria-do-palmar-rs-abre-selecao-para-cadastro-reserva-e-contratacoes-temporarias",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Santa Vitória do Palmar",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "17/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Santa Vitória do Palmar - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBTYW50YW5hIGRhIEJvYSBWaXN0YWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1zYW50YW5hLWRhLWJvYS12aXN0YS1ycy1hYnJlLWNvbmN1cnNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtMTU0NDI=",
     "orgao": "Prefeitura de Santana da Boa Vista",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-da-boa-vista-rs-abre-concurso-com-salarios-de-ate-15442",
@@ -1708,21 +1663,6 @@
     "data_encerramento": "08/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Santo Cristo - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIFNlYmFzdGnDo28gZG8gQ2HDrWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1zYW8tc2ViYXN0aWFvLWRvLWNhaS1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtZmlzY2FsLW11bmljaXBhbA==",
-    "orgao": "Prefeitura de São Sebastião do Caí",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sebastiao-do-cai-rs-abre-processo-seletivo-para-fiscal-municipal",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "São Sebastião do Caí",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "17/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "São Sebastião do Caí - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTYXB1Y2FpYSBkbyBTdWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FwdWNhaWEtZG8tc3VsLXJzLWFicmUtY29uY3Vyc28tY29tLTE1LXZhZ2FzLXBhcmEtZ3VhcmRhLW11bmljaXBhbA==",
@@ -1830,21 +1770,6 @@
     "localizacao": "Tucunduva - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBWYWxlIGRvIFNvbGh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS12YWxlLWRvLXNvbC1ycy1hYnJlLXNlbGVjYW8tcGFyYS1tb25pdG9yLXNvY2lhbC1jb20tY2FkYXN0cm8tcmVzZXJ2YQ==",
-    "orgao": "Prefeitura de Vale do Sol",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vale-do-sol-rs-abre-selecao-para-monitor-social-com-cadastro-reserva",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Vale do Sol",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "17/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Vale do Sol - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBWYWxlIFJlYWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtdmFsZS1yZWFsLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9mZXNzb3ItZGUtbWF0ZW1hdGljYQ==",
     "orgao": "Prefeitura de Vale Real",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-vale-real-rs-abre-processo-seletivo-para-professor-de-matematica",
@@ -1888,21 +1813,6 @@
     "data_encerramento": "07/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Vera Cruz - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBWZXJhbsOzcG9saXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtdmVyYW5vcG9saXMtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLWFyZWEtZGEtZWR1Y2FjYW8=",
-    "orgao": "Prefeitura de Veranópolis",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-veranopolis-rs-abre-processo-seletivo-para-area-da-educacao",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Veranópolis",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "17/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Veranópolis - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBWaWxhIEZsb3Jlc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS12aWxhLWZsb3Jlcy1ycy1hYnJlLWNvbmN1cnNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtOTc3OA==",
@@ -2005,7 +1915,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "18/12/2026",
+    "data_encerramento": "04/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -2355,6 +2265,21 @@
     "localizacao": "Anchieta - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBBbml0YSBHYXJpYmFsZGlodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYW5pdGEtZ2FyaWJhbGRpLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1kaXZlcnNvcy1uaXZlaXMtZGUtZXNjb2xhcmlkYWRl",
+    "orgao": "Prefeitura de Anita Garibaldi",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-anita-garibaldi-sc-abre-processo-seletivo-para-diversos-niveis-de-escolaridade",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Anita Garibaldi",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "23/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Anita Garibaldi - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBBbnTDtG5pbyBDYXJsb3NodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYW50b25pby1jYXJsb3Mtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tc2FsYXJpb3MtZGUtYXRlLTUxMzA=",
     "orgao": "Prefeitura de Antônio Carlos",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-antonio-carlos-sc-abre-processo-seletivo-com-salarios-de-ate-5130",
@@ -2383,21 +2308,6 @@
     "data_encerramento": "03/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "Balneário Camboriú - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBCYXJyYSBCb25pdGFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYmFycmEtYm9uaXRhLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1mYXJtYWNldXRpY28tY29tLXNhbGFyaW8tZGUtNjI0MA==",
-    "orgao": "Prefeitura de Barra Bonita",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-barra-bonita-sc-abre-processo-seletivo-para-farmaceutico-com-salario-de-6240",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Barra Bonita",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "17/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Barra Bonita - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBCZWxtb250ZWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1iZWxtb250ZS1zYy1hYnJlLWNvbmN1cnNvLWUtcHJvY2Vzc28tc2VsZXRpdm8tY29tLXNhbGFyaW9zLWRlLWF0ZS01OTM3",
@@ -2745,6 +2655,21 @@
     "localizacao": "Major Gercino - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBNYXJhY2Fqw6FodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtbWFyYWNhamEtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tMjktdmFnYXMtZS1zYWxhcmlvcy1kZS1hdGUtOTgwNw==",
+    "orgao": "Prefeitura de Maracajá",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-maracaja-sc-abre-processo-seletivo-com-29-vagas-e-salarios-de-ate-9807",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Maracajá",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "04/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Maracajá - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBNYXJlbWFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtbWFyZW1hLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tY29tLXNhbGFyaW9zLWRlLWF0ZS04NDc0",
     "orgao": "Prefeitura de Marema",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marema-sc-abre-processo-seletivo-com-salarios-de-ate-8474",
@@ -2893,21 +2818,6 @@
     "data_encerramento": "11/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Princesa - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBSYW5jaG8gUXVlaW1hZG9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtcmFuY2hvLXF1ZWltYWRvLXNjLWFicmUtc2VsZWNhby1wYXJhLWNvbmR1dG9yLWRlLWFtYnVsYW5jaWE=",
-    "orgao": "Prefeitura de Rancho Queimado",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-rancho-queimado-sc-abre-selecao-para-condutor-de-ambulancia",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Rancho Queimado",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "17/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Rancho Queimado - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBSaXF1ZXphaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXJpcXVlemEtc2MtYWJyZS1jb25jdXJzby1jb20tc2FsYXJpb3MtZGUtYXRlLTc2MDI=",
@@ -3161,6 +3071,21 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "15/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "U2VjcmV0YXJpYSBNdW5pY2lwYWwgZGUgQXNzaXN0w6puY2lhIFNvY2lhbCBkZSBCcmHDp28gZG8gTm9ydGVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYnJhY28tZG8tbm9ydGUtc2MtYWJyZS12YWdhLXBhcmEtb3JpZW50YWRvci1zb2NpYWw=",
+    "orgao": "Secretaria Municipal de Assistência Social de Braço do Norte",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-braco-do-norte-sc-abre-vaga-para-orientador-social",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
