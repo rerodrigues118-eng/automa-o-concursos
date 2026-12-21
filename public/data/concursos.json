@@ -400,7 +400,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "21/12/2026",
+    "data_encerramento": "04/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "Brasil"
   },
@@ -475,7 +475,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "21/12/2026",
+    "data_encerramento": "13/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -715,7 +715,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "21/12/2026",
+    "data_encerramento": "03/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "Jesuítas - PR"
   },
@@ -855,21 +855,6 @@
     "localizacao": "Santa Cruz de Monte Castelo - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIEpvw6NvIGRvIENhaXXDoWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1zYW8tam9hby1kby1jYWl1YS1wci1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS0xMi12YWdhcy1lLWNhZGFzdHJvLXJlc2VydmE=",
-    "orgao": "Prefeitura de São João do Caiuá",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-caiua-pr-abre-processo-seletivo-com-12-vagas-e-cadastro-reserva",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "São João do Caiuá",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "20/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "São João do Caiuá - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBTw6NvIEpvw6NvIGRvIFRyaXVuZm9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FvLWpvYW8tZG8tdHJpdW5mby1wci1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtc2F1ZGUtY29tLXNhbGFyaW9zLWRlLWF0ZS01Nzk0",
     "orgao": "Prefeitura de São João do Triunfo",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-do-triunfo-pr-abre-processo-seletivo-para-saude-com-salarios-de-ate-5794",
@@ -913,6 +898,21 @@
     "data_encerramento": "11/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "São José dos Pinhais - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIE1pZ3VlbCBkbyBJZ3Vhw6d1aHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXNhby1taWd1ZWwtZG8taWd1YWN1LXByLWFicmUtc2VsZWNvZXMtcGFyYS1jYWRhc3Ryby1yZXNlcnZhLW5hLWVkdWNhY2Fv",
+    "orgao": "Prefeitura de São Miguel do Iguaçu",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-do-iguacu-pr-abre-selecoes-para-cadastro-reserva-na-educacao",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "São Miguel do Iguaçu",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "23/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "São Miguel do Iguaçu - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTZW5nw6lzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXNlbmdlcy1wci1hYnJlLWNvbmN1cnNvLXB1YmxpY28tcGFyYS1ndWFyZGEtY2l2aWwtbXVuaWNpcGFsLWNvbS1zYWxhcmlvcy1kZS01MDk3",
@@ -1001,21 +1001,6 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "14/01/2027",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
-    "id": "VVRGUFIgLSBVbml2ZXJzaWRhZGUgVGVjbm9sw7NnaWNhIEZlZGVyYWwgZG8gUGFyYW7DoWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvdXRmcHItYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLXByb2Zlc3NvcmVzLXN1YnN0aXR1dG9zLW5vLWNhbXB1cy1kb2lzLXZpemluaG9z",
-    "orgao": "UTFPR - Universidade Tecnológica Federal do Paraná",
-    "link": "https://www.pciconcursos.com.br/noticias/utfpr-abre-processo-seletivo-para-professores-substitutos-no-campus-dois-vizinhos",
-    "categoria": "Federal",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "20/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -1225,7 +1210,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "21/12/2026",
+    "data_encerramento": "20/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -1393,21 +1378,6 @@
     "data_encerramento": "23/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Espumoso - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBGZWxpemh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1mZWxpei1ycy1hYnJlLXNlbGVjYW8tcGFyYS1hZ2VudGUtY29tdW5pdGFyaW8tZGUtc2F1ZGUtZS1wc2ljb2xvZ28=",
-    "orgao": "Prefeitura de Feliz",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-feliz-rs-abre-selecao-para-agente-comunitario-de-saude-e-psicologo",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Feliz",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "20/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Feliz - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBGbG9yZXMgZGEgQ3VuaGFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtZmxvcmVzLWRhLWN1bmhhLXJzLWFicmUtc2VsZWNhby1wYXJhLW1lZGljby1naW5lY29sb2dpc3RhLWNvbS1zYWxhcmlvLWRlLTEwMDYz",
@@ -1755,6 +1725,21 @@
     "localizacao": "Sapucaia do Sul - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBTZWRlIE5vdmFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2VkZS1ub3ZhLXJzLXByb3Jyb2dhLWluc2NyaWNvZXMtZGUtY29uY3Vyc28tcHVibGljby1lLXByb2Nlc3NvLXNlbGV0aXZv",
+    "orgao": "Prefeitura de Sede Nova",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sede-nova-rs-prorroga-inscricoes-de-concurso-publico-e-processo-seletivo",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Sede Nova",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "18/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Sede Nova - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBUYXBlc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS10YXBlcy1ycy1hYnJlLWNvbmN1cnNvLXBhcmEtZGl2ZXJzb3MtY2FyZ29zLWUtY2FkYXN0cm8tcmVzZXJ2YQ==",
     "orgao": "Prefeitura de Tapes",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tapes-rs-abre-concurso-para-diversos-cargos-e-cadastro-reserva",
@@ -1995,21 +1980,6 @@
     "localizacao": "Várias - PR"
   },
   {
-    "id": "Q8OibWFyYSBkZSDDgWd1YXMgRnJpYXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2NhbWFyYS1kZS1hZ3Vhcy1mcmlhcy1zYy1hYnJlLWNvbmN1cnNvLXBhcmEtdGVzb3VyZWlyby1jb250YWRvci1lLWNvbnRyb2xlLWludGVybm8=",
-    "orgao": "Câmara de Águas Frias",
-    "link": "https://www.pciconcursos.com.br/noticias/camara-de-aguas-frias-sc-abre-concurso-para-tesoureiro-contador-e-controle-interno",
-    "categoria": "Outros",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "20/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
     "id": "Q8OibWFyYSBkZSBDZWxzbyBSYW1vc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvY2FtYXJhLWRlLWNlbHNvLXJhbW9zLXNjLWFicmUtY29uY3Vyc28tcGFyYS1jb250cm9sYWRvci1pbnRlcm5v",
     "orgao": "Câmara de Celso Ramos",
     "link": "https://www.pciconcursos.com.br/noticias/camara-de-celso-ramos-sc-abre-concurso-para-controlador-interno",
@@ -2065,24 +2035,9 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "21/12/2026",
+    "data_encerramento": "28/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Vereadores do Município de Vidal Ramos - PR"
-  },
-  {
-    "id": "Q0lUIEZsb3JpcGEgLSBDZW50cmFsIGRlIEludGVsaWfDqm5jaWEgZW0gVHVyaXNtb2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvY2l0LWZsb3JpcGEtc2MtYWJyZS0yNy12YWdhcy1wYXJhLXBlc3F1aXNhZG9yZXMtZGUtY2FtcG8tY29tLWZvY28tZW0tZXN0dWRhbnRlcw==",
-    "orgao": "CIT Floripa - Central de Inteligência em Turismo",
-    "link": "https://www.pciconcursos.com.br/noticias/cit-floripa-sc-abre-27-vagas-para-pesquisadores-de-campo-com-foco-em-estudantes",
-    "categoria": "Outros",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "20/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
   },
   {
     "id": "Q29uc8OzcmNpbyBJbnRlcm11bmljaXBhbCBkbyBTZXJ2acOnbyBTb2Npb2Fzc2lzdGVuY2lhbCBkZSBBbHRhIENvbXBsZXhpZGFkZSwgQ2FzYSBMYXIgUGVxdWVubyBQcsOtbmNpcGVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2Nhc2EtbGFyLXBlcXVlbm8tcHJpbmNpcGUtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLWNhcmdvLWRlLXBzaWNvbG9nYS1jb20tc2FsYXJpby1kZS00OTQy",
@@ -2250,21 +2205,6 @@
     "localizacao": "Várias - PR"
   },
   {
-    "id": "SUZDIC0gSW5zdGl0dXRvIEZlZGVyYWwgQ2F0YXJpbmVuc2VodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2lmYy1zYy1hYnJlLXNlbGVjYW8tcGFyYS1wcm9mZXNzb3Itc3Vic3RpdHV0by1lbS1mcmFpYnVyZ28tY29tLXNhbGFyaW9zLWRlLWF0ZS04MzQw",
-    "orgao": "IFC - Instituto Federal Catarinense",
-    "link": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-selecao-para-professor-substituto-em-fraiburgo-com-salarios-de-ate-8340",
-    "categoria": "Federal",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "20/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
     "id": "SUZDIC0gSW5zdGl0dXRvIEZlZGVyYWwgZGUgRWR1Y2HDp8OjbywgQ2nDqm5jaWEgZSBUZWNub2xvZ2lhIENhdGFyaW5lbnNlaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9pZmMtc2MtYWJyZS1wcm9jZXNzb3Mtc2VsZXRpdm9zLXBhcmEtcHJvZmVzc29yZXMtZW0tY29uY29yZGlhLWUtYXJhcXVhcmk=",
     "orgao": "IFC - Instituto Federal de Educação, Ciência e Tecnologia Catarinense",
     "link": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-processos-seletivos-para-professores-em-concordia-e-araquari",
@@ -2280,9 +2220,9 @@
     "localizacao": "Várias - PR"
   },
   {
-    "id": "SU1BIC0gSW5zdGl0dXRvIGRvIE1laW8gQW1iaWVudGUgZG8gRXN0YWRvIGRlIFNhbnRhIENhdGFyaW5haHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9pbWEtc2MtYWJyZS1jb25jdXJzby1wdWJsaWNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtMTIzMDA=",
+    "id": "SU1BIC0gSW5zdGl0dXRvIGRvIE1laW8gQW1iaWVudGUgZG8gRXN0YWRvIGRlIFNhbnRhIENhdGFyaW5haHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9pbWEtc2Mtc3VzcGVuZGUtaW5zY3JpY29lcy1kby1jb25jdXJzby1lLWFudW5jaWEtcmVhYmVydHVyYQ==",
     "orgao": "IMA - Instituto do Meio Ambiente do Estado de Santa Catarina",
-    "link": "https://www.pciconcursos.com.br/noticias/ima-sc-abre-concurso-publico-com-salarios-de-ate-12300",
+    "link": "https://www.pciconcursos.com.br/noticias/ima-sc-suspende-inscricoes-do-concurso-e-anuncia-reabertura",
     "categoria": "Outros",
     "uf": "PR",
     "cidade": "Meio Ambiente do Estado de Santa Catarina",
@@ -2290,7 +2230,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "21/12/2026",
+    "data_encerramento": "11/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Meio Ambiente do Estado de Santa Catarina - PR"
   },
@@ -2473,21 +2413,6 @@
     "data_encerramento": "14/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Brusque - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBDYW5vaW5oYXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtY2Fub2luaGFzLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9maXNzaW9uYWlzLWRhLWVkdWNhY2Fv",
-    "orgao": "Prefeitura de Canoinhas",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-canoinhas-sc-abre-processo-seletivo-para-profissionais-da-educacao",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Canoinhas",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "20/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Canoinhas - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBDaGFwYWTDo28gZG8gTGFnZWFkb2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jaGFwYWRhby1kby1sYWdlYWRvLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tY29tLXNhbGFyaW9zLWRlLWF0ZS0yMTI5MQ==",
@@ -2685,21 +2610,6 @@
     "localizacao": "Jacinto Machado - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBKYWd1YXJ1bmFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtamFndWFydW5hLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wc2ljb2xvZ28tY29tLXJlbXVuZXJhY2FvLWRlLTM4ODc=",
-    "orgao": "Prefeitura de Jaguaruna",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-jaguaruna-sc-abre-processo-seletivo-para-psicologo-com-remuneracao-de-3887",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Jaguaruna",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "20/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Jaguaruna - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBMYWdlc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvbXVuaWNpcGlvLWRlLWxhZ2VzLXNjLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tY29tLXNhbGFyaW9zLWRlLWF0ZS0yMTQ4Nw==",
     "orgao": "Prefeitura de Lages",
     "link": "https://www.pciconcursos.com.br/noticias/municipio-de-lages-sc-abre-processo-seletivo-com-salarios-de-ate-21487",
@@ -2770,7 +2680,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "21/12/2026",
+    "data_encerramento": "11/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Major Vieira - PR"
   },
@@ -2920,7 +2830,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "21/12/2026",
+    "data_encerramento": "11/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Rio do Sul - PR"
   },
@@ -3205,7 +3115,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "21/12/2026",
+    "data_encerramento": "05/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Xavantina - PR"
   },
