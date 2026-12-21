@@ -615,6 +615,21 @@
     "localizacao": "Andirá - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBCb20gSmVzdXMgZG8gU3VsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWJvbS1qZXN1cy1kby1zdWwtcHItYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLXByb2Zpc3Npb25hbC1kZS1hcG9pby1lc2NvbGFy",
+    "orgao": "Prefeitura de Bom Jesus do Sul",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-do-sul-pr-abre-processo-seletivo-para-profissional-de-apoio-escolar",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Bom Jesus do Sul",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "28/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Bom Jesus do Sul - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBDYW1iYXLDoWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jYW1iYXJhLXByLWFicmUtc2VsZWNhby1jb20tMTUwLXZhZ2FzLXBhcmEtcHJvZmVzc29yZXM=",
     "orgao": "Prefeitura de Cambará",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cambara-pr-abre-selecao-com-150-vagas-para-professores",
@@ -1350,6 +1365,21 @@
     "localizacao": "Cerro Branco - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBDb3RpcG9yw6NodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtY290aXBvcmEtcnMtYWJyZS1zZWxlY29lcy1jb20tMTYtdmFnYXMtbmEtZWR1Y2FjYW8=",
+    "orgao": "Prefeitura de Cotiporã",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cotipora-rs-abre-selecoes-com-16-vagas-na-educacao",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Cotiporã",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "04/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Cotiporã - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBFbmNydXppbGhhZGEgZG8gU3VsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWVuY3J1emlsaGFkYS1kby1zdWwtcnMtYWJyZS1zZWxlY2FvLXBhcmEtc2VydmVudGUtZS1zZWNyZXRhcmlvLWRlLWVzY29sYQ==",
     "orgao": "Prefeitura de Encruzilhada do Sul",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-encruzilhada-do-sul-rs-abre-selecao-para-servente-e-secretario-de-escola",
@@ -1603,6 +1633,21 @@
     "data_encerramento": "28/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Passo Fundo - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBQZWxvdGFzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXBlbG90YXMtcnMtYWJyZS1zZWxlY2FvLWNvbS00MC12YWdhcy1wYXJhLXByb2Zlc3Nvci1kZS1lZHVjYWNhby1pbmZhbnRpbA==",
+    "orgao": "Prefeitura de Pelotas",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pelotas-rs-abre-selecao-com-40-vagas-para-professor-de-educacao-infantil",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Pelotas",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "28/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Pelotas - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBQaXJhdGluaWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1waXJhdGluaS1ycy1hYnJlLWNvbmN1cnNvLXB1YmxpY28tY29tLXJlbXVuZXJhY29lcy1kZS1hdGUtNzQ2Mg==",
