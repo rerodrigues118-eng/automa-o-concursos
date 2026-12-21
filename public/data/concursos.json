@@ -345,6 +345,21 @@
     "localizacao": "Curitiba - PR"
   },
   {
+    "id": "UkZCIC0gU2VjcmV0YXJpYSBFc3BlY2lhbCBkYSBSZWNlaXRhIEZlZGVyYWwgZG8gQnJhc2lsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9yZWNlaXRhLWZlZGVyYWwtZG8tYnJhc2lsLWNvbmN1cnNvLWFicmUtMTQ2LXZhZ2FzLXBhcmEtYXVkaXRvci1lLWFuYWxpc3RhLWNvbS1zYWxhcmlvcy1kZS1hdGUtMjI5MjE=",
+    "orgao": "RFB - Secretaria Especial da Receita Federal do Brasil",
+    "link": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
+    "categoria": "Federal",
+    "uf": "BR",
+    "cidade": "Várias",
+    "prioridade": true,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "04/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Brasil"
+  },
+  {
     "id": "U0FBIE1TIC0gU3Vic2VjcmV0YXJpYSBkZSBBc3N1bnRvcyBBZG1pbmlzdHJhdGl2b3MgZG8gTWluaXN0w6lyaW8gZGEgU2HDumRlaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9taW5pc3RlcmlvLWRhLXNhdWRlLXByb3Jyb2dhLWluc2NyaWNvZXMtcGFyYS1wcm9jZXNzby1zZWxldGl2by1jb20tMzAwLXZhZ2Fz",
     "orgao": "SAA MS - Subsecretaria de Assuntos Administrativos do Ministério da Saúde",
     "link": "https://www.pciconcursos.com.br/noticias/ministerio-da-saude-prorroga-inscricoes-para-processo-seletivo-com-300-vagas",
@@ -386,21 +401,6 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "24/02/2027",
-    "status": "Inscrições abertas",
-    "localizacao": "Brasil"
-  },
-  {
-    "id": "UkZCIC0gU2VjcmV0YXJpYSBFc3BlY2lhbCBkYSBSZWNlaXRhIEZlZGVyYWwgZG8gQnJhc2lsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9yZWNlaXRhLWZlZGVyYWwtZG8tYnJhc2lsLWNvbmN1cnNvLWFicmUtMTQ2LXZhZ2FzLXBhcmEtYXVkaXRvci1lLWFuYWxpc3RhLWNvbS1zYWxhcmlvcy1kZS1hdGUtMjI5MjE=",
-    "orgao": "RFB - Secretaria Especial da Receita Federal do Brasil",
-    "link": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
-    "categoria": "Federal",
-    "uf": "BR",
-    "cidade": "Várias",
-    "prioridade": true,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "04/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "Brasil"
   },
@@ -658,6 +658,21 @@
     "data_encerramento": "21/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Campo Mourão - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBDw6JuZGlkbyBkZSBBYnJldWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jYW5kaWRvLWRlLWFicmV1LXByLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tY29tLXNhbGFyaW9zLWRlLWF0ZS01LW1pbA==",
+    "orgao": "Prefeitura de Cândido de Abreu",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-candido-de-abreu-pr-abre-processo-seletivo-com-salarios-de-ate-5-mil",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Cândido de Abreu",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "12/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Cândido de Abreu - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBDZXJybyBBenVsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWNlcnJvLWF6dWwtcHItYWJyZS1zZWxlY2FvLWNvbS0xNC12YWdhcy1wYXJhLXByb2Zlc3NvcmVzLW5hLWFyZWEtZGEtZWR1Y2FjYW8=",
@@ -1016,6 +1031,51 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "14/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "VVRGUFIgLSBVbml2ZXJzaWRhZGUgVGVjbm9sw7NnaWNhIEZlZGVyYWwgZG8gUGFyYW7DoWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvdXRmcHItcHItYWJyZS1zZWxlY2FvLXBhcmEtcHJvZmVzc29yLXN1YnN0aXR1dG8tbm8tY2FtcHVzLWRlLXRvbGVkbw==",
+    "orgao": "UTFPR - Universidade Tecnológica Federal do Paraná",
+    "link": "https://www.pciconcursos.com.br/noticias/utfpr-pr-abre-selecao-para-professor-substituto-no-campus-de-toledo",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "01/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "VVRGUFIgLSBVbml2ZXJzaWRhZGUgVGVjbm9sw7NnaWNhIEZlZGVyYWwgZG8gUGFyYW7DoWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvdXRmcHItcHItYWJyZS1zZWxlY2FvLXBhcmEtcHJvZmVzc29yLXN1YnN0aXR1dG8tY29tLXNhbGFyaW8tZGUtYXRlLTgzNDA=",
+    "orgao": "UTFPR - Universidade Tecnológica Federal do Paraná",
+    "link": "https://www.pciconcursos.com.br/noticias/utfpr-pr-abre-selecao-para-professor-substituto-com-salario-de-ate-8340",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "20/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "Q0lTR0EgLSBDb25zw7NyY2lvIEludGVybXVuaWNpcGFsIGRlIERlc2Vudm9sdmltZW50byBTdXN0ZW50w6F2ZWwgZGEgU2VycmEgR2HDumNoYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvY2lzZ2EtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tYXRlLWNpbmNvLXZhZ2FzLXBhcmEtYW5hbGlzdGFzLWFtYmllbnRhaXM=",
+    "orgao": "CISGA - Consórcio Intermunicipal de Desenvolvimento Sustentável da Serra Gaúcha",
+    "link": "https://www.pciconcursos.com.br/noticias/cisga-rs-abre-processo-seletivo-com-ate-cinco-vagas-para-analistas-ambientais",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "22/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -1453,6 +1513,21 @@
     "data_encerramento": "24/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Forquetinha - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBHcmFtYWRvaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWdyYW1hZG8tcnMtYWJyZS1jb25jdXJzby1jb20tMTkwLXZhZ2FzLWUtY2FkYXN0cm8tcmVzZXJ2YS1uYS1lZHVjYWNhbw==",
+    "orgao": "Prefeitura de Gramado",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-gramado-rs-abre-concurso-com-190-vagas-e-cadastro-reserva-na-educacao",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Gramado",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "28/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Gramado - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBIZXJ2ZWlyYXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtaGVydmVpcmFzLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9maXNzaW9uYWlzLWRhLWVkdWNhY2FvLWNvbS0yNy12YWdhcw==",
@@ -2415,6 +2490,36 @@
     "localizacao": "Bocaina do Sul - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBCb20gSmVzdXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYm9tLWplc3VzLXNjLWFicmUtY29uY3Vyc28tcGFyYS1uaXZlaXMtbWVkaW8tZS1zdXBlcmlvcg==",
+    "orgao": "Prefeitura de Bom Jesus",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-sc-abre-concurso-para-niveis-medio-e-superior",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Bom Jesus",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "19/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Bom Jesus - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBCb20gSmVzdXMgZG8gT2VzdGVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYm9tLWplc3VzLWRvLW9lc3RlLXNjLWFicmUtdmFnYXMtcGFyYS1wcm9maXNzaW9uYWlzLWRlLWRpZmVyZW50ZXMtbml2ZWlzLWRlLWVzY29sYXJpZGFkZQ==",
+    "orgao": "Prefeitura de Bom Jesus do Oeste",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jesus-do-oeste-sc-abre-vagas-para-profissionais-de-diferentes-niveis-de-escolaridade",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Bom Jesus do Oeste",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Bom Jesus do Oeste - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBCcmHDp28gZG8gTm9ydGVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYnJhY28tZG8tbm9ydGUtc2MtYWJyZS12YWdhLXBhcmEtYmlibGlvdGVjb25vbWlzdGE=",
     "orgao": "Prefeitura de Braço do Norte",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-braco-do-norte-sc-abre-vaga-para-biblioteconomista",
@@ -2548,6 +2653,21 @@
     "data_encerramento": "10/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Governador Celso Ramos - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBHdWFyYWNpYWJhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWd1YXJhY2lhYmEtc2MtYWJyZS1jb25jdXJzby1jb20tc2FsYXJpb3MtZGUtYXRlLTc5ODQ=",
+    "orgao": "Prefeitura de Guaraciaba",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaraciaba-sc-abre-concurso-com-salarios-de-ate-7984",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Guaraciaba",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "19/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Guaraciaba - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBJbWJ1aWFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtaW1idWlhLXNjLWFicmUtY29uY3Vyc28tY29tLTExLXZhZ2FzLWUtc2FsYXJpb3MtZGUtYXRlLTczNjI=",
