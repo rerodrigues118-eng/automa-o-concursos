@@ -420,21 +420,6 @@
     "localizacao": "Brasil"
   },
   {
-    "id": "TWFyaW5oYSBkbyBCcmFzaWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL21hcmluaGEtZG8tYnJhc2lsLWFicmUtc2VsZWNhby1jb20tNjc4LXZhZ2FzLWRlLXByYWNhcy10ZW1wb3Jhcmlvcy1wYXJhLWRpdmVyc29zLW5pdmVpcy1kZS1lc2NvbGFyaWRhZGU=",
-    "orgao": "Marinha do Brasil",
-    "link": "https://www.pciconcursos.com.br/noticias/marinha-do-brasil-abre-selecao-com-678-vagas-de-pracas-temporarios-para-diversos-niveis-de-escolaridade",
-    "categoria": "Federal",
-    "uf": "BR",
-    "cidade": "Várias",
-    "prioridade": true,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "03/02/2027",
-    "status": "Inscrições abertas",
-    "localizacao": "Brasil"
-  },
-  {
     "id": "U0FBIE1TIC0gU3Vic2VjcmV0YXJpYSBkZSBBc3N1bnRvcyBBZG1pbmlzdHJhdGl2b3MgZG8gTWluaXN0w6lyaW8gZGEgU2HDumRlaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9taW5pc3RlcmlvLWRhLXNhdWRlLXByb3Jyb2dhLWluc2NyaWNvZXMtcGFyYS1wcm9jZXNzby1zZWxldGl2by1jb20tMzAwLXZhZ2Fz",
     "orgao": "SAA MS - Subsecretaria de Assuntos Administrativos do Ministério da Saúde",
     "link": "https://www.pciconcursos.com.br/noticias/ministerio-da-saude-prorroga-inscricoes-para-processo-seletivo-com-300-vagas",
@@ -870,6 +855,21 @@
     "localizacao": "Palmital - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBQZWFiaXJ1aHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXBlYWJpcnUtcHItcmVhYnJlLWluc2NyaWNvZXMtZG8tcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9mZXNzb3I=",
+    "orgao": "Prefeitura de Peabiru",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-peabiru-pr-reabre-inscricoes-do-processo-seletivo-para-professor",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Peabiru",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "03/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Peabiru - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBQaXJhcXVhcmFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtcGlyYXF1YXJhLXByLWFicmUtY29uY3Vyc28tY29tLTUwLXZhZ2FzLXBhcmEtcHJvZmVzc29yZXM=",
     "orgao": "Prefeitura de Piraquara",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piraquara-pr-abre-concurso-com-50-vagas-para-professores",
@@ -973,6 +973,21 @@
     "data_encerramento": "23/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "São Miguel do Iguaçu - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBTZW5nw6lzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXNlbmdlcy1wci1hYnJlLWNvbmN1cnNvLXB1YmxpY28tcGFyYS1ndWFyZGEtY2l2aWwtbXVuaWNpcGFsLWNvbS1zYWxhcmlvcy1kZS01MDk3",
+    "orgao": "Prefeitura de Sengés",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-senges-pr-abre-concurso-publico-para-guarda-civil-municipal-com-salarios-de-5097",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Sengés",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Sengés - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkbyBNdW5pY8OtcGlvIGRlIFBpbmhhaXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtcGluaGFpcy1wci1hYnJlLXRyZXMtbm92b3MtY29uY3Vyc29zLXB1YmxpY29zLWNvbS1zYWxhcmlvcy1pbmljaWFpcy1kZS1hdGUtMjEtbWls",
@@ -1275,6 +1290,21 @@
     "localizacao": "Várias - PR"
   },
   {
+    "id": "SUZSUyAtIEluc3RpdHV0byBGZWRlcmFsIGRlIEVkdWNhw6fDo28sIENpw6puY2lhIGUgVGVjbm9sb2dpYSBkbyBSaW8gR3JhbmRlIGRvIFN1bCAtIENhbXB1cyBBbHZvcmFkYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvaWZycy1ycy1hYnJlLXNlbGVjYW8tcGFyYS1wcm9mZXNzb3Itc3Vic3RpdHV0by1kZS1tYXRlbWF0aWNhLW5vLWNhbXB1cy1hbHZvcmFkYQ==",
+    "orgao": "IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul - Campus Alvorada",
+    "link": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-selecao-para-professor-substituto-de-matematica-no-campus-alvorada",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "06/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
     "id": "SUZSUyAtIEluc3RpdHV0byBGZWRlcmFsIGRlIEVkdWNhw6fDo28sIENpw6puY2lhIGUgVGVjbm9sb2dpYSBkbyBSaW8gR3JhbmRlIGRvIFN1bCAtIENhbXB1cyBGYXJyb3VwaWxoYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvaWZycy1ycy1hYnJlLXNlbGVjYW8tcGFyYS1lc3RhZ2lvLWRlLW5pdmVpcy1tZWRpby1lLXN1cGVyaW9yLWVtLWZhcnJvdXBpbGhhLWNvbS1ib2xzYXMtZGUtYXRlLTEwNTU=",
     "orgao": "IFRS - Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul - Campus Farroupilha",
     "link": "https://www.pciconcursos.com.br/noticias/ifrs-rs-abre-selecao-para-estagio-de-niveis-medio-e-superior-em-farroupilha-com-bolsas-de-ate-1055",
@@ -1408,6 +1438,21 @@
     "data_encerramento": "31/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Cachoeira do Sul - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBDYXDDo28gQm9uaXRvIGRvIFN1bGh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jYXBhby1ib25pdG8tZG8tc3VsLXJzLWFicmUtY29uY3Vyc28tcHVibGljby1lLXByb2Nlc3NvLXNlbGV0aXZvLXB1YmxpY28=",
+    "orgao": "Prefeitura de Capão Bonito do Sul",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capao-bonito-do-sul-rs-abre-concurso-publico-e-processo-seletivo-publico",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Capão Bonito do Sul",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "21/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Capão Bonito do Sul - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBDZXJyaXRvaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWNlcnJpdG8tcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLW51dHJpY2lvbmlzdGE=",
@@ -2008,6 +2053,21 @@
     "data_encerramento": "23/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Tucunduva - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBUdXBhcmVuZGlodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtdHVwYXJlbmRpLXJzLWFicmUtc2VsZWNhby1wYXJhLWRpdmVyc29zLWNhcmdvcy1lLXNhbGFyaW9zLWRlLWF0ZS0yNy01LW1pbA==",
+    "orgao": "Prefeitura de Tuparendi",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tuparendi-rs-abre-selecao-para-diversos-cargos-e-salarios-de-ate-27-5-mil",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Tuparendi",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "31/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Tuparendi - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBWYWxlIFJlYWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtdmFsZS1yZWFsLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1wcm9mZXNzb3ItZGUtbWF0ZW1hdGljYQ==",
