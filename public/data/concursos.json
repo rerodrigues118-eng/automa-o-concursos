@@ -475,7 +475,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "24/02/2027",
+    "data_encerramento": "08/03/2027",
     "status": "Inscrições abertas",
     "localizacao": "Brasil"
   },
@@ -1288,6 +1288,21 @@
     "data_encerramento": "28/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
+  },
+  {
+    "id": "Q8OibWFyYSBkZSBWZXJlYWRvcmVzIGRlIFPDo28gRnJhbmNpc2NvIGRlIFBhdWxhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9jYW1hcmEtZGUtc2FvLWZyYW5jaXNjby1kZS1wYXVsYS1ycy1hYnJlLXNlbGVjYW8tcGFyYS1jb250YWRvcg==",
+    "orgao": "Câmara de Vereadores de São Francisco de Paula",
+    "link": "https://www.pciconcursos.com.br/noticias/camara-de-sao-francisco-de-paula-rs-abre-selecao-para-contador",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Vereadores de São Francisco de Paula",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "04/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Vereadores de São Francisco de Paula - PR"
   },
   {
     "id": "Q0lTR0EgLSBDb25zw7NyY2lvIEludGVybXVuaWNpcGFsIGRlIERlc2Vudm9sdmltZW50byBTdXN0ZW50w6F2ZWwgZGEgU2VycmEgR2HDumNoYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvY2lzZ2EtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tYXRlLWNpbmNvLXZhZ2FzLXBhcmEtYW5hbGlzdGFzLWFtYmllbnRhaXM=",
@@ -2310,6 +2325,21 @@
     "localizacao": "Tapes - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBUb3JyZXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtdG9ycmVzLXJzLWFicmUtc2VsZWNhby1wYXJhLWNhZGFzdHJvLWRlLXJlc2VydmEtZGUtZXN0YWdpYXJpb3M=",
+    "orgao": "Prefeitura de Torres",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-torres-rs-abre-selecao-para-cadastro-de-reserva-de-estagiarios",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Torres",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "28/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Torres - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBUcsOqcyBBcnJvaW9zaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXRyZXMtYXJyb2lvcy1ycy1hYnJlLWNvbmN1cnNvLWNvbS04OC12YWdhcy1pbWVkaWF0YXMtZS1mb3JtYWNhby1kZS1jYWRhc3Ryby1yZXNlcnZh",
     "orgao": "Prefeitura de Três Arroios",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tres-arroios-rs-abre-concurso-com-88-vagas-imediatas-e-formacao-de-cadastro-reserva",
@@ -3225,9 +3255,9 @@
     "localizacao": "Irati - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBJdGFwZW1haHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWl0YXBlbWEtc2MtYWJyZS1jb25jdXJzby1jb20tNzUtdmFnYXMtZS1zYWxhcmlvcy1kZS1hdGUtMTIzMDg=",
+    "id": "UHJlZmVpdHVyYSBkZSBJdGFwZW1haHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWl0YXBlbWEtc2MtYWJyZS1jb25jdXJzby1jb20tNzctdmFnYXMtZS1zYWxhcmlvcy1kZS1hdGUtMTIzMDg=",
     "orgao": "Prefeitura de Itapema",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapema-sc-abre-concurso-com-75-vagas-e-salarios-de-ate-12308",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapema-sc-abre-concurso-com-77-vagas-e-salarios-de-ate-12308",
     "categoria": "Administrativo",
     "uf": "PR",
     "cidade": "Itapema",
@@ -3270,9 +3300,9 @@
     "localizacao": "Itapoá - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBJdHVwb3JhbmdhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWl0dXBvcmFuZ2Etc2MtYWJyZS10cmVzLW5vdm9zLWVkaXRhaXMtcGFyYS1kaXZlcnNvcy1jYXJnb3M=",
+    "id": "UHJlZmVpdHVyYSBkZSBJdHVwb3JhbmdhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWl0dXBvcmFuZ2Etc2MtcmV0aWZpY2EtY3Jvbm9ncmFtYS1kZS10cmVzLXByb2Nlc3Nvcy1zZWxldGl2b3M=",
     "orgao": "Prefeitura de Ituporanga",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-abre-tres-novos-editais-para-diversos-cargos",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ituporanga-sc-retifica-cronograma-de-tres-processos-seletivos",
     "categoria": "Administrativo",
     "uf": "PR",
     "cidade": "Ituporanga",
@@ -3280,7 +3310,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "30/12/2026",
+    "data_encerramento": "18/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Ituporanga - PR"
   },
