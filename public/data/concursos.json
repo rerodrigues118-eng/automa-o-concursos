@@ -825,6 +825,21 @@
     "localizacao": "Bom Jesus do Sul - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBDYWZlbMOibmRpYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jYWZlbGFuZGlhLXByLWFicmUtY29uY3Vyc28tcHVibGljby1jb20tMTY2LXZhZ2FzLWUtc2FsYXJpb3MtZGUtYXRlLTI2LW1pbA==",
+    "orgao": "Prefeitura de Cafelândia",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cafelandia-pr-abre-concurso-publico-com-166-vagas-e-salarios-de-ate-26-mil",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Cafelândia",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "04/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Cafelândia - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBDYW1iYXLDoWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jYW1iYXJhLXByLWFicmUtc2VsZWNhby1jb20tMTUwLXZhZ2FzLXBhcmEtcHJvZmVzc29yZXM=",
     "orgao": "Prefeitura de Cambará",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cambara-pr-abre-selecao-com-150-vagas-para-professores",
@@ -1635,6 +1650,21 @@
     "localizacao": "Várias - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBBbGVjcmltaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWFsZWNyaW0tcnMtYWJyZS1jb25jdXJzby1wdWJsaWNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtNTUzNA==",
+    "orgao": "Prefeitura de Alecrim",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alecrim-rs-abre-concurso-publico-com-salarios-de-ate-5534",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Alecrim",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "26/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Alecrim - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBBbmRyw6kgZGEgUm9jaGFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYW5kcmUtZGEtcm9jaGEtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLW1lZGljby12ZXRlcmluYXJpbw==",
     "orgao": "Prefeitura de André da Rocha",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-andre-da-rocha-rs-abre-processo-seletivo-para-medico-veterinario",
@@ -1753,6 +1783,21 @@
     "data_encerramento": "31/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Cachoeira do Sul - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBDYWNpcXVlIERvYmxlaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWNhY2lxdWUtZG9ibGUtcnMtYWJyZS1wcm9jZXNzb3Mtc2VsZXRpdm9zLXBhcmEtMTctdmFnYXMtbmEtYXJlYS1kYS1lZHVjYWNhbw==",
+    "orgao": "Prefeitura de Cacique Doble",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cacique-doble-rs-abre-processos-seletivos-para-17-vagas-na-area-da-educacao",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Cacique Doble",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Cacique Doble - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBDYWliYXTDqWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jYWliYXRlLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1tb25pdG9yLWRlLWVkdWNhY2FvLWk=",
@@ -1903,6 +1948,21 @@
     "data_encerramento": "08/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Dom Pedrito - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBEb3V0b3IgUmljYXJkb2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1kb3V0b3ItcmljYXJkby1ycy1hYnJlLXNlbGVjYW8tcGFyYS1wcm9mZXNzb3Jlcy1jb20tc2FsYXJpb3MtZGUtNDE2MQ==",
+    "orgao": "Prefeitura de Doutor Ricardo",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-doutor-ricardo-rs-abre-selecao-para-professores-com-salarios-de-4161",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Doutor Ricardo",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "15/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Doutor Ricardo - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBFbmNhbnRhZG9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtZW5jYW50YWRvLXJzLWFicmUtc2VsZWNhby1wYXJhLWNhZGFzdHJvLWRlLXJlc2VydmEtZGUtcHJvZmVzc29yZXM=",
@@ -2160,6 +2220,21 @@
     "localizacao": "Muitos Capões - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBOb3ZhIEFyYcOnw6FodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtbm92YS1hcmFjYS1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS02LXZhZ2FzLWUtY2FkYXN0cm8tcmVzZXJ2YQ==",
+    "orgao": "Prefeitura de Nova Araçá",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-araca-rs-abre-processo-seletivo-com-6-vagas-e-cadastro-reserva",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Nova Araçá",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "12/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Nova Araçá - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBOb3ZhIFBldHLDs3BvbGlzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLW5vdmEtcGV0cm9wb2xpcy1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtbW90b3Jpc3RhLWUtcHJvZmVzc29yLWRlLWFsZW1hbw==",
     "orgao": "Prefeitura de Nova Petrópolis",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-petropolis-rs-abre-processo-seletivo-para-motorista-e-professor-de-alemao",
@@ -2250,6 +2325,21 @@
     "localizacao": "Pelotas - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBQZWxvdGFzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9tdW5pY2lwaW8tZGUtcGVsb3Rhcy1ycy1hYnJlLXNlbGVjYW8tY29tLTE4LXZhZ2FzLXBhcmEtbW90b3Jpc3RhLWRlLXRyYW5zcG9ydGUtZXNjb2xhcg==",
+    "orgao": "Prefeitura de Pelotas",
+    "link": "https://www.pciconcursos.com.br/noticias/municipio-de-pelotas-rs-abre-selecao-com-18-vagas-para-motorista-de-transporte-escolar",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Pelotas",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "30/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Pelotas - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBQaXJhdGluaWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1waXJhdGluaS1ycy1hYnJlLWNvbmN1cnNvLXB1YmxpY28tY29tLXJlbXVuZXJhY29lcy1kZS1hdGUtNzQ2Mg==",
     "orgao": "Prefeitura de Piratini",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piratini-rs-abre-concurso-publico-com-remuneracoes-de-ate-7462",
@@ -2336,6 +2426,21 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "08/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Santo Cristo - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBTYW50byBDcmlzdG9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FudG8tY3Jpc3RvLXJzLWFicmUtc2VsZWNhby1wYXJhLWZvcm1hY2FvLWRlLWNhZGFzdHJvLXJlc2VydmEtZGUtbW9uaXRvcmVz",
+    "orgao": "Prefeitura de Santo Cristo",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-cristo-rs-abre-selecao-para-formacao-de-cadastro-reserva-de-monitores",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Santo Cristo",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "20/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Santo Cristo - PR"
   },
@@ -2563,6 +2668,21 @@
     "data_encerramento": "08/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Vitória das Missões - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBYYW5ncmktTMOhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXhhbmdyaS1sYS1ycy1hYnJlLXNlbGVjYW8tcGFyYS10ZWNuaWNvcy1lbS1lbmZlcm1hZ2VtLWNvbS02LXZhZ2FzLWltZWRpYXRhcw==",
+    "orgao": "Prefeitura de Xangri-Lá",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-xangri-la-rs-abre-selecao-para-tecnicos-em-enfermagem-com-6-vagas-imediatas",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Xangri",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Xangri - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkbyBNdW5pY8OtcGlvIGRlIEZhcnJvdXBpbGhhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWZhcnJvdXBpbGhhLXJzLWFicmUtc2VsZWNhby1wYXJhLWF0ZS0zMC1tb25pdG9yZXMtZGUtZXN0dWRhbnRlcy1jb20tZGVmaWNpZW5jaWE=",
