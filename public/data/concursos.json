@@ -375,6 +375,51 @@
     "localizacao": "Curitiba - PR"
   },
   {
+    "id": "QU5QRCAtIEFnw6puY2lhIE5hY2lvbmFsIGRlIFByb3Rlw6fDo28gZGUgRGFkb3NodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2FucGQtYWJyZS1jb25jdXJzby1jb20tNTAtdmFnYXMtZGUtZXNwZWNpYWxpc3RhLWUtc2FsYXJpby1kZS0xNzcyNg==",
+    "orgao": "ANPD - Agência Nacional de Proteção de Dados",
+    "link": "https://www.pciconcursos.com.br/noticias/anpd-abre-concurso-com-50-vagas-de-especialista-e-salario-de-17726",
+    "categoria": "Federal",
+    "uf": "BR",
+    "cidade": "Várias",
+    "prioridade": true,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "25/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Brasil"
+  },
+  {
+    "id": "QkNCIC0gQmFuY28gQ2VudHJhbCBkbyBCcmFzaWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2JhbmNvLWNlbnRyYWwtZG8tYnJhc2lsLWFicmUtY29uY3Vyc28tY29tLTEwMC12YWdhcy1kZS1hdWRpdG9yLW5vLWRmLXJqLWUtc3A=",
+    "orgao": "BCB - Banco Central do Brasil",
+    "link": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-100-vagas-de-auditor-no-df-rj-e-sp",
+    "categoria": "Federal",
+    "uf": "BR",
+    "cidade": "Várias",
+    "prioridade": true,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "04/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Brasil"
+  },
+  {
+    "id": "QkNCIC0gQmFuY28gQ2VudHJhbCBkbyBCcmFzaWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2JhbmNvLWNlbnRyYWwtZG8tYnJhc2lsLWFicmUtY29uY3Vyc28tY29tLTUwLXZhZ2FzLXBhcmEtdGVjbmljbw==",
+    "orgao": "BCB - Banco Central do Brasil",
+    "link": "https://www.pciconcursos.com.br/noticias/banco-central-do-brasil-abre-concurso-com-50-vagas-para-tecnico",
+    "categoria": "Federal",
+    "uf": "BR",
+    "cidade": "Várias",
+    "prioridade": true,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "04/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Brasil"
+  },
+  {
     "id": "UkZCIC0gU2VjcmV0YXJpYSBFc3BlY2lhbCBkYSBSZWNlaXRhIEZlZGVyYWwgZG8gQnJhc2lsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9yZWNlaXRhLWZlZGVyYWwtZG8tYnJhc2lsLWNvbmN1cnNvLWFicmUtMTQ2LXZhZ2FzLXBhcmEtYXVkaXRvci1lLWFuYWxpc3RhLWNvbS1zYWxhcmlvcy1kZS1hdGUtMjI5MjE=",
     "orgao": "RFB - Secretaria Especial da Receita Federal do Brasil",
     "link": "https://www.pciconcursos.com.br/noticias/receita-federal-do-brasil-concurso-abre-146-vagas-para-auditor-e-analista-com-salarios-de-ate-22921",
@@ -855,6 +900,21 @@
     "localizacao": "Cascavel - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBDdXJpw7p2YWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jdXJpdXZhLXByLWFicmUtc2VsZWNhby1jb20tcmVtdW5lcmFjb2VzLWRlLWF0ZS01MTMw",
+    "orgao": "Prefeitura de Curiúva",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-curiuva-pr-abre-selecao-com-remuneracoes-de-ate-5130",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Curiúva",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "10/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Curiúva - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBEb2lzIFZpemluaG9zaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWRvaXMtdml6aW5ob3MtcHItYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLW8tY2FyZ28tZGUtbWFlLXNvY2lhbA==",
     "orgao": "Prefeitura de Dois Vizinhos",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dois-vizinhos-pr-abre-processo-seletivo-para-o-cargo-de-mae-social",
@@ -868,6 +928,21 @@
     "data_encerramento": "05/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Dois Vizinhos - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBGbG9yIGRhIFNlcnJhIGRvIFN1bGh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1mbG9yLWRhLXNlcnJhLWRvLXN1bC1wci1hYnJlLXNlbGVjYW8tY29tLXNhbGFyaW9zLWRlLWF0ZS00OTY5",
+    "orgao": "Prefeitura de Flor da Serra do Sul",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-flor-da-serra-do-sul-pr-abre-selecao-com-salarios-de-ate-4969",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Flor da Serra do Sul",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "28/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Flor da Serra do Sul - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBHb2lveGltaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWdvaW94aW0tcHItYWJyZS1zZWxlY2FvLWNvbS0yMS12YWdhcy1lLWNhZGFzdHJvLXJlc2VydmEtcGFyYS1wcm9mZXNzb3Jlcw==",
@@ -1635,6 +1710,21 @@
     "localizacao": "Arroio do Padre - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBCb2EgVmlzdGEgZG8gQnVyaWPDoWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1ib2EtdmlzdGEtZG8tYnVyaWNhLXJzLWFicmUtc2VsZWNhby1wYXJhLWFnZW50ZS1lZHVjYWNpb25hbA==",
+    "orgao": "Prefeitura de Boa Vista do Buricá",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-vista-do-burica-rs-abre-selecao-para-agente-educacional",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Boa Vista do Buricá",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "11/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Boa Vista do Buricá - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBCb2EgVmlzdGEgZG8gU3VsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWJvYS12aXN0YS1kby1zdWwtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLXByb2Zlc3NvcmVz",
     "orgao": "Prefeitura de Boa Vista do Sul",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-boa-vista-do-sul-rs-abre-processo-seletivo-para-professores",
@@ -1755,6 +1845,36 @@
     "localizacao": "Cerro Branco - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBDaWRyZWlyYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jaWRyZWlyYS1ycy1hYnJlLXNlbGVjYW8tcGFyYS1jYWRhc3Ryby1yZXNlcnZhLWRlLWVzdGFnaWFyaW9z",
+    "orgao": "Prefeitura de Cidreira",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cidreira-rs-abre-selecao-para-cadastro-reserva-de-estagiarios",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Cidreira",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "17/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Cidreira - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBDb25zdGFudGluYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jb25zdGFudGluYS1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS01NS12YWdhcy1lLWNhZGFzdHJvLXJlc2VydmEtcGFyYS1wcm9mZXNzb3Jlcw==",
+    "orgao": "Prefeitura de Constantina",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-constantina-rs-abre-processo-seletivo-com-55-vagas-e-cadastro-reserva-para-professores",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Constantina",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Constantina - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBDb3JvbmVsIEJpY2Fjb2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jb3JvbmVsLWJpY2Fjby1ycy1hYnJlLXZhZ2EtcGFyYS1hdGVuZGVudGUtZGUtZmFybWFjaWE=",
     "orgao": "Prefeitura de Coronel Bicaco",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-coronel-bicaco-rs-abre-vaga-para-atendente-de-farmacia",
@@ -1798,6 +1918,21 @@
     "data_encerramento": "18/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Coxilha - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBEb20gUGVkcml0b2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1kb20tcGVkcml0by1ycy1hYnJlLXNlbGVjYW8tcGFyYS1hZ2VudGUtZGUtY2FkYXN0cmFtZW50by1jb20tc2FsYXJpby1kZS0xOTEw",
+    "orgao": "Prefeitura de Dom Pedrito",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dom-pedrito-rs-abre-selecao-para-agente-de-cadastramento-com-salario-de-1910",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Dom Pedrito",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Dom Pedrito - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBFbmNydXppbGhhZGEgZG8gU3VsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWVuY3J1emlsaGFkYS1kby1zdWwtcnMtcHJvcnJvZ2Etc2VsZWNhby1wYXJhLXNlcnZlbnRlLWUtc2VjcmV0YXJpby1kZS1lc2NvbGE=",
@@ -2293,6 +2428,21 @@
     "data_encerramento": "08/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "São Marcos - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIE5pY29sYXVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FvLW5pY29sYXUtcnMtYWJyZS1jb25jdXJzby1jb20tc2FsYXJpb3MtZGUtYXRlLTE0Nzcw",
+    "orgao": "Prefeitura de São Nicolau",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-nicolau-rs-abre-concurso-com-salarios-de-ate-14770",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "São Nicolau",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "04/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "São Nicolau - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTw6NvIFZpY2VudGUgZG8gU3VsaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXNhby12aWNlbnRlLWRvLXN1bC1ycy1hYnJlLXNlbGVjYW8tcGFyYS1wcm9maXNzaW9uYWlzLWRhLWVkdWNhY2FvLWNvbS0yOC12YWdhcy1lLWNhZGFzdHJvLXJlc2VydmE=",
@@ -3358,6 +3508,21 @@
     "data_encerramento": "17/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Lajeado Grande - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBMaW5kb2lhIGRvIFN1bGh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1saW5kb2lhLWRvLXN1bC1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtcHJvZmVzc29yLWRlLWluZ2xlcw==",
+    "orgao": "Prefeitura de Lindoia do Sul",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-lindoia-do-sul-sc-abre-processo-seletivo-para-professor-de-ingles",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Lindoia do Sul",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "08/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Lindoia do Sul - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBMdWl6IEFsdmVzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWx1aXotYWx2ZXMtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLWRpdmVyc29zLWNhcmdvcy1lLWNhZGFzdHJvLXJlc2VydmE=",
