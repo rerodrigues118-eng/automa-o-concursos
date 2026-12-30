@@ -1000,7 +1000,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "30/12/2026",
+    "data_encerramento": "01/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "Kaloré - PR"
   },
@@ -1225,7 +1225,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "30/12/2026",
+    "data_encerramento": "01/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -1425,21 +1425,6 @@
     "localizacao": "Várias - PR"
   },
   {
-    "id": "Rk1TLVNMIC0gRnVuZGHDp8OjbyBNdW5pY2lwYWwgZGUgU2HDumRlIGRlIFPDo28gTGVvcG9sZG9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2Ztcy1kZS1zYW8tbGVvcG9sZG8tcnMtYWJyZS1zZWxlY2FvLWNvbS0yMy12YWdhcy1lLXNhbGFyaW9zLWRlLWF0ZS0xOTU3NA==",
-    "orgao": "FMS-SL - Fundação Municipal de Saúde de São Leopoldo",
-    "link": "https://www.pciconcursos.com.br/noticias/fms-de-sao-leopoldo-rs-abre-selecao-com-23-vagas-e-salarios-de-ate-19574",
-    "categoria": "Outros",
-    "uf": "PR",
-    "cidade": "Várias",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Várias - PR"
-  },
-  {
     "id": "RlVSRyAtIFVuaXZlcnNpZGFkZSBGZWRlcmFsIGRvIFJpbyBHcmFuZGVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2Z1cmctcnMtYWJyZS1jb25jdXJzby1jb20tNS12YWdhcy1wYXJhLWNhcmdvcy10ZWNuaWNvLWFkbWluaXN0cmF0aXZvcy1lbS1lZHVjYWNhbw==",
     "orgao": "FURG - Universidade Federal do Rio Grande",
     "link": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-concurso-com-5-vagas-para-cargos-tecnico-administrativos-em-educacao",
@@ -1496,6 +1481,21 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "20/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "RlVSRyAtIFVuaXZlcnNpZGFkZSBGZWRlcmFsIGRvIFJpbyBHcmFuZGVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2Z1cmctcnMtYWJyZS1zZWxlY2FvLXBhcmEtZG9jZW50ZS1jb20tc2FsYXJpby1kZS1hdGUtMjUtOC1taWw=",
+    "orgao": "FURG - Universidade Federal do Rio Grande",
+    "link": "https://www.pciconcursos.com.br/noticias/furg-rs-abre-selecao-para-docente-com-salario-de-ate-25-8-mil",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "15/02/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -1665,36 +1665,6 @@
     "localizacao": "Alecrim - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBBbmRyw6kgZGEgUm9jaGFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYW5kcmUtZGEtcm9jaGEtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLW1lZGljby12ZXRlcmluYXJpbw==",
-    "orgao": "Prefeitura de André da Rocha",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-andre-da-rocha-rs-abre-processo-seletivo-para-medico-veterinario",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "André da Rocha",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "André da Rocha - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBBcnJvaW8gZG8gUGFkcmVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYXJyb2lvLWRvLXBhZHJlLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1lbmZlcm1laXJv",
-    "orgao": "Prefeitura de Arroio do Padre",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-padre-rs-abre-processo-seletivo-para-enfermeiro",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Arroio do Padre",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Arroio do Padre - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBBcnJvaW8gZG8gUGFkcmVodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYXJyb2lvLWRvLXBhZHJlLXJzLW9mZXJ0YS12YWdhLWNvbS1zYWxhcmlvLWRlLTIwNDItcGFyYS1jb25kdXRvci1kZS1tYXF1aW5hcy1lLXZlaWN1bG9z",
     "orgao": "Prefeitura de Arroio do Padre",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-arroio-do-padre-rs-oferta-vaga-com-salario-de-2042-para-condutor-de-maquinas-e-veiculos",
@@ -1800,21 +1770,6 @@
     "localizacao": "Cacique Doble - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBDYWliYXTDqWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jYWliYXRlLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1tb25pdG9yLWRlLWVkdWNhY2FvLWk=",
-    "orgao": "Prefeitura de Caibaté",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-caibate-rs-abre-processo-seletivo-para-monitor-de-educacao-i",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Caibaté",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Caibaté - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBDYW1wbyBCb21odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtY2FtcG8tYm9tLXJzLWFicmUtc2VsZWNhby1jb20tYXRlLTEyOC12YWdhcy1uYS1lZHVjYWNhbw==",
     "orgao": "Prefeitura de Campo Bom",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-campo-bom-rs-abre-selecao-com-ate-128-vagas-na-educacao",
@@ -1845,19 +1800,19 @@
     "localizacao": "Capão Bonito do Sul - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBDZXJybyBCcmFuY29odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtY2Vycm8tYnJhbmNvLXJzLWFicmUtb2l0by1wcm9jZXNzb3Mtc2VsZXRpdm9zLXBhcmEtYS1hcmVhLWRhLWVkdWNhY2Fv",
-    "orgao": "Prefeitura de Cerro Branco",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-cerro-branco-rs-abre-oito-processos-seletivos-para-a-area-da-educacao",
+    "id": "UHJlZmVpdHVyYSBkZSBDYXDDo28gZGEgQ2Fub2FodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtY2FwYW8tZGEtY2Fub2EtcnMtYWJyZS1zZWxlY2FvLXBhcmEtbWVkaWNvcy1lbS1kaXZlcnNhcy1lc3BlY2lhbGlkYWRlcw==",
+    "orgao": "Prefeitura de Capão da Canoa",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-capao-da-canoa-rs-abre-selecao-para-medicos-em-diversas-especialidades",
     "categoria": "Administrativo",
     "uf": "PR",
-    "cidade": "Cerro Branco",
+    "cidade": "Capão da Canoa",
     "prioridade": false,
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
+    "data_encerramento": "04/01/2027",
     "status": "Inscrições abertas",
-    "localizacao": "Cerro Branco - PR"
+    "localizacao": "Capão da Canoa - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBDaWRyZWlyYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1jaWRyZWlyYS1ycy1hYnJlLXNlbGVjYW8tcGFyYS1jYWRhc3Ryby1yZXNlcnZhLWRlLWVzdGFnaWFyaW9z",
@@ -2190,21 +2145,6 @@
     "localizacao": "Marques de Souza - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBNYXRvIExlaXTDo29odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtbWF0by1sZWl0YW8tcnMtYWJyZS1hdGUtNTUtdmFnYXMtZW1lcmdlbmNpYWlzLW5hLWFyZWEtZGEtZWR1Y2FjYW8=",
-    "orgao": "Prefeitura de Mato Leitão",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-mato-leitao-rs-abre-ate-55-vagas-emergenciais-na-area-da-educacao",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Mato Leitão",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Mato Leitão - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBNdWl0b3MgQ2Fww7Vlc2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1tdWl0b3MtY2Fwb2VzLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tY29tLTE5LXZhZ2FzLXBhcmEtcHJvZmVzc29yZXMtZS1wc2ljb3BlZGFnb2dv",
     "orgao": "Prefeitura de Muitos Capões",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-muitos-capoes-rs-abre-processo-seletivo-com-19-vagas-para-professores-e-psicopedagogo",
@@ -2235,21 +2175,6 @@
     "localizacao": "Nova Araçá - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBOb3ZhIFBldHLDs3BvbGlzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLW5vdmEtcGV0cm9wb2xpcy1ycy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtbW90b3Jpc3RhLWUtcHJvZmVzc29yLWRlLWFsZW1hbw==",
-    "orgao": "Prefeitura de Nova Petrópolis",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-petropolis-rs-abre-processo-seletivo-para-motorista-e-professor-de-alemao",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Nova Petrópolis",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Nova Petrópolis - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBPc8OzcmlvaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLW9zb3Jpby1ycy1hYnJlLXNlbGVjYW8tcGFyYS1jYWRhc3Ryby1yZXNlcnZhLWRlLWVzdGFnaWFyaW9zLWRlLW5pdmVpcy10ZWNuaWNvLWUtc3VwZXJpb3I=",
     "orgao": "Prefeitura de Osório",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-osorio-rs-abre-selecao-para-cadastro-reserva-de-estagiarios-de-niveis-tecnico-e-superior",
@@ -2278,21 +2203,6 @@
     "data_encerramento": "05/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Passo Fundo - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBQZWxvdGFzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXBlbG90YXMtcnMtYWJyZS1zZWxlY2FvLWNvbS04MC12YWdhcy1wYXJhLWF1eGlsaWFyLWRlLWVkdWNhY2FvLWluZmFudGls",
-    "orgao": "Prefeitura de Pelotas",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-pelotas-rs-abre-selecao-com-80-vagas-para-auxiliar-de-educacao-infantil",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Pelotas",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Pelotas - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBQZWxvdGFzaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXBlbG90YXMtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tNDAtdmFnYXMtcGFyYS1wcm9mZXNzb3ItaQ==",
@@ -2335,24 +2245,9 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "30/12/2026",
+    "data_encerramento": "05/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Pelotas - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBQaXJhdGluaWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1waXJhdGluaS1ycy1hYnJlLWNvbmN1cnNvLXB1YmxpY28tY29tLXJlbXVuZXJhY29lcy1kZS1hdGUtNzQ2Mg==",
-    "orgao": "Prefeitura de Piratini",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-piratini-rs-abre-concurso-publico-com-remuneracoes-de-ate-7462",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Piratini",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Piratini - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTYW50YSBUZXJlemFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FudGEtdGVyZXphLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1jYXJnb3MtZGUtbml2ZWwtZnVuZGFtZW50YWwtY29tLWdhbmhvcy1kZS1hdGUtMjQ3OQ==",
@@ -2595,21 +2490,6 @@
     "localizacao": "Três Arroios - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBUdXBhbmNpcmV0w6NodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtdHVwYW5jaXJldGEtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tOC12YWdhcy1wYXJhLW1vdG9yaXN0YS1lLW9wZXJhZG9yLWRlLW1hcXVpbmFz",
-    "orgao": "Prefeitura de Tupanciretã",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tupancireta-rs-abre-processo-seletivo-com-8-vagas-para-motorista-e-operador-de-maquinas",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Tupanciretã",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "Tupanciretã - PR"
-  },
-  {
     "id": "UHJlZmVpdHVyYSBkZSBUdXBhcmVuZGlodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtdHVwYXJlbmRpLXJzLWFicmUtc2VsZWNhby1wYXJhLWRpdmVyc29zLWNhcmdvcy1lLXNhbGFyaW9zLWRlLWF0ZS0yNy01LW1pbA==",
     "orgao": "Prefeitura de Tuparendi",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-tuparendi-rs-abre-selecao-para-diversos-cargos-e-salarios-de-ate-27-5-mil",
@@ -2833,6 +2713,36 @@
     "data_encerramento": "06/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
+  },
+  {
+    "id": "VW5pcGFtcGEgLSBVbml2ZXJzaWRhZGUgRmVkZXJhbCBkbyBQYW1wYWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvdW5pcGFtcGEtcnMtYWJyZS1zZWxlY2FvLXNpbXBsaWZpY2FkYS1wYXJhLXByb2Zlc3Nvci1kZS1saWJyYXMtY29tLWJvbHNhLWRlLTE4NTA=",
+    "orgao": "Unipampa - Universidade Federal do Pampa",
+    "link": "https://www.pciconcursos.com.br/noticias/unipampa-rs-abre-selecao-simplificada-para-professor-de-libras-com-bolsa-de-1850",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "14/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBCYWxuZcOhcmlvIENhbWJvcmnDumh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1iYWxuZWFyaW8tY2FtYm9yaXUtc2MtYWJyZS1jb25jdXJzby1jb20tOTAtdmFnYXMtcGFyYS1ndWFyZGEtbXVuaWNpcGFs",
+    "orgao": "Prefeitura de Balneário Camboriú",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-balneario-camboriu-sc-abre-concurso-com-90-vagas-para-guarda-municipal",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Balneário Camboriú",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "03/02/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Balneário Camboriú - PR"
   },
   {
     "id": "QU1VUkVMIC0gQXNzb2NpYcOnw6NvIGRlIE11bmljw61waW9zIGRhIFJlZ2nDo28gZGUgTGFndW5haHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9hbXVyZWwtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tc2FsYXJpb3MtZGUtMTM2NjgtcGFyYS1wcm9maXNzaW9uYWlzLWRlLW5pdmVsLXN1cGVyaW9y",
@@ -3163,21 +3073,6 @@
     "data_encerramento": "08/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Anita Garibaldi - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBCYWxuZcOhcmlvIENhbWJvcmnDumh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1iYWxuZWFyaW8tY2FtYm9yaXUtc2MtYWJyZS1jb25jdXJzby1jb20tOTAtdmFnYXMtcGFyYS1ndWFyZGEtbXVuaWNpcGFs",
-    "orgao": "Prefeitura de Balneário Camboriú",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-balneario-camboriu-sc-abre-concurso-com-90-vagas-para-guarda-municipal",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "Balneário Camboriú",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "03/02/2027",
-    "status": "Inscrições abertas",
-    "localizacao": "Balneário Camboriú - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBCYWxuZcOhcmlvIFJpbmPDo29odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYmFsbmVhcmlvLXJpbmNhby1zYy1hYnJlLWNvbmN1cnNvLXBhcmEtMTUtdmFnYXMtZS1jYWRhc3Ryby1yZXNlcnZh",
@@ -3733,21 +3628,6 @@
     "data_encerramento": "06/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Santa Terezinha - PR"
-  },
-  {
-    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIEJlcm5hcmRpbm9odHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FvLWJlcm5hcmRpbm8tc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLWRpdmVyc29zLW5pdmVpcy1jb20tc2FsYXJpb3MtYXRlLTI3NDQ=",
-    "orgao": "Prefeitura de São Bernardino",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-bernardino-sc-abre-processo-seletivo-para-diversos-niveis-com-salarios-ate-2744",
-    "categoria": "Administrativo",
-    "uf": "PR",
-    "cidade": "São Bernardino",
-    "prioridade": false,
-    "is_curitiba": false,
-    "nivel": "Médio / Superior",
-    "data_abertura": "Ver edital",
-    "data_encerramento": "29/12/2026",
-    "status": "Inscrições abertas",
-    "localizacao": "São Bernardino - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTw6NvIEpvw6NvIGRvIEl0YXBlcmnDumh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1zYW8tam9hby1kby1pdGFwZXJpdS1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS0xNjEtdmFnYXMtZS1jYWRhc3Ryby1kZS1yZXNlcnZh",
