@@ -1680,6 +1680,21 @@
     "localizacao": "Várias - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBBanVyaWNhYmFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYWp1cmljYWJhLXJzLWFicmUtc2VsZWNhby1wYXJhLWFnZW50ZXMtY29tdW5pdGFyaW9zLWRlLXNhdWRl",
+    "orgao": "Prefeitura de Ajuricaba",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ajuricaba-rs-abre-selecao-para-agentes-comunitarios-de-saude",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Ajuricaba",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "18/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Ajuricaba - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBBbGVjcmltaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWFsZWNyaW0tcnMtYWJyZS1jb25jdXJzby1wdWJsaWNvLWNvbS1zYWxhcmlvcy1kZS1hdGUtNTUzNA==",
     "orgao": "Prefeitura de Alecrim",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-alecrim-rs-abre-concurso-publico-com-salarios-de-ate-5534",
@@ -1935,6 +1950,21 @@
     "localizacao": "Coxilha - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBEb2lzIElybcOjb3NodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtZG9pcy1pcm1hb3MtcnMtYWJyZS1zZWxlY2FvLXBhcmEtY2FkYXN0cm8tcmVzZXJ2YS1kZS1wcm9mZXNzb3Jlcy1jb20tbml2ZWwtc3VwZXJpb3I=",
+    "orgao": "Prefeitura de Dois Irmãos",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dois-irmaos-rs-abre-selecao-para-cadastro-reserva-de-professores-com-nivel-superior",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Dois Irmãos",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "18/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Dois Irmãos - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBEb20gUGVkcml0b2h0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1kb20tcGVkcml0by1ycy1hYnJlLXNlbGVjYW8tcGFyYS1hZ2VudGUtZGUtY2FkYXN0cmFtZW50by1jb20tc2FsYXJpby1kZS0xOTEw",
     "orgao": "Prefeitura de Dom Pedrito",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-dom-pedrito-rs-abre-selecao-para-agente-de-cadastramento-com-salario-de-1910",
@@ -2008,6 +2038,21 @@
     "data_encerramento": "08/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Espumoso - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBFc3RyZWxhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWVzdHJlbGEtcnMtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLW1vdG9yaXN0YXMtbmEtYXJlYS1kYS1zYXVkZQ==",
+    "orgao": "Prefeitura de Estrela",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-estrela-rs-abre-processo-seletivo-para-motoristas-na-area-da-saude",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Estrela",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "18/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Estrela - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBGYWd1bmRlcyBWYXJlbGFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtZmFndW5kZXMtdmFyZWxhLXJzLWFicmUtc2VsZWNhby1wYXJhLW1vbml0b3ItZGUtYWx1bm8tZXNwZWNpYWw=",
@@ -2186,6 +2231,21 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "31/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Marques de Souza - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBNYXJxdWVzIGRlIFNvdXphaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLW1hcnF1ZXMtZGUtc291emEtcnMtYWJyZS1zZWxlY2FvLXBhcmEtcHJvZmVzc29yZXMtZS1tb25pdG9yLWVkdWNhY2lvbmFs",
+    "orgao": "Prefeitura de Marques de Souza",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-marques-de-souza-rs-abre-selecao-para-professores-e-monitor-educacional",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Marques de Souza",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "11/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Marques de Souza - PR"
   },
@@ -2475,6 +2535,21 @@
     "localizacao": "São Nicolau - PR"
   },
   {
+    "id": "UHJlZmVpdHVyYSBkZSBTw6NvIFNlcMOpaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXNhby1zZXBlLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1lbmdlbmhlaXJvcy1lLWFnZW50ZS10ZWNuaWNv",
+    "orgao": "Prefeitura de São Sepé",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-sepe-rs-abre-processo-seletivo-para-engenheiros-e-agente-tecnico",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "São Sepé",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "07/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "São Sepé - PR"
+  },
+  {
     "id": "UHJlZmVpdHVyYSBkZSBTYXB1Y2FpYSBkbyBTdWxodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2FwdWNhaWEtZG8tc3VsLXJzLWFicmUtY29uY3Vyc28tY29tLTE1LXZhZ2FzLXBhcmEtZ3VhcmRhLW11bmljaXBhbA==",
     "orgao": "Prefeitura de Sapucaia do Sul",
     "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-sapucaia-do-sul-rs-abre-concurso-com-15-vagas-para-guarda-municipal",
@@ -2488,6 +2563,21 @@
     "data_encerramento": "17/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Sapucaia do Sul - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBTZWJlcmlodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2ViZXJpLXJzLWFicmUtcHJvY2Vzc28tc2VsZXRpdm8tcGFyYS1udXRyaWNpb25pc3RhLWZhcm1hY2V1dGljby1lLXBzaWNvbG9nbw==",
+    "orgao": "Prefeitura de Seberi",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-seberi-rs-abre-processo-seletivo-para-nutricionista-farmaceutico-e-psicologo",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Seberi",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "06/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Seberi - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBTZWRlIE5vdmFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtc2VkZS1ub3ZhLXJzLXByb3Jyb2dhLWluc2NyaWNvZXMtZGUtY29uY3Vyc28tcHVibGljby1lLXByb2Nlc3NvLXNlbGV0aXZv",
@@ -2895,6 +2985,21 @@
     "localizacao": "Várias - PR"
   },
   {
+    "id": "RkNFUCAtIEZ1bmRhw6fDo28gZGUgQ3VsdHVyYSBlIEV2ZW50b3MgZGUgUGlyYXR1YmFodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2ZjZXAtc2MtYWJyZS1zZWxlY2FvLWVtZXJnZW5jaWFsLXBhcmEtYWdlbnRlLWRlLXNlcnZpY29zLWdlcmFpcy1pbnRlcm5vcw==",
+    "orgao": "FCEP - Fundação de Cultura e Eventos de Piratuba",
+    "link": "https://www.pciconcursos.com.br/noticias/fcep-sc-abre-selecao-emergencial-para-agente-de-servicos-gerais-internos",
+    "categoria": "Outros",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "31/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
     "id": "RkVCRSAtIEZ1bmRhw6fDo28gRWR1Y2FjaW9uYWwgZGUgQnJ1c3F1ZWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvZmViZS1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLXBhcmEtY2FyZ28tZGUtbml2ZWwtc3VwZXJpb3I=",
     "orgao": "FEBE - Fundação Educacional de Brusque",
     "link": "https://www.pciconcursos.com.br/noticias/febe-sc-abre-processo-seletivo-para-cargo-de-nivel-superior",
@@ -3041,6 +3146,21 @@
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
     "data_encerramento": "25/01/2027",
+    "status": "Inscrições abertas",
+    "localizacao": "Várias - PR"
+  },
+  {
+    "id": "SUZDIC0gSW5zdGl0dXRvIEZlZGVyYWwgQ2F0YXJpbmVuc2VodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL2lmYy1zYy1hYnJlLXZhZ2EtcGFyYS1wcm9mZXNzb3Itc3Vic3RpdHV0by1lbS1jb25jb3JkaWE=",
+    "orgao": "IFC - Instituto Federal Catarinense",
+    "link": "https://www.pciconcursos.com.br/noticias/ifc-sc-abre-vaga-para-professor-substituto-em-concordia",
+    "categoria": "Federal",
+    "uf": "PR",
+    "cidade": "Várias",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "31/12/2026",
     "status": "Inscrições abertas",
     "localizacao": "Várias - PR"
   },
@@ -3193,6 +3313,21 @@
     "data_encerramento": "04/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Belmonte - PR"
+  },
+  {
+    "id": "UHJlZmVpdHVyYSBkZSBCb20gSmFyZGltIGRhIFNlcnJhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLWJvbS1qYXJkaW0tZGEtc2VycmEtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1jb20tMTAtdmFnYXMtZS1jYWRhc3Ryby1yZXNlcnZh",
+    "orgao": "Prefeitura de Bom Jardim da Serra",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-bom-jardim-da-serra-sc-abre-processo-seletivo-com-10-vagas-e-cadastro-reserva",
+    "categoria": "Administrativo",
+    "uf": "PR",
+    "cidade": "Bom Jardim da Serra",
+    "prioridade": false,
+    "is_curitiba": false,
+    "nivel": "Médio / Superior",
+    "data_abertura": "Ver edital",
+    "data_encerramento": "31/12/2026",
+    "status": "Inscrições abertas",
+    "localizacao": "Bom Jardim da Serra - PR"
   },
   {
     "id": "UHJlZmVpdHVyYSBkZSBCb20gSmVzdXNodHRwczovL3d3dy5wY2ljb25jdXJzb3MuY29tLmJyL25vdGljaWFzL3ByZWZlaXR1cmEtZGUtYm9tLWplc3VzLXNjLWFicmUtY29uY3Vyc28tcGFyYS1uaXZlaXMtbWVkaW8tZS1zdXBlcmlvcg==",
@@ -3375,9 +3510,9 @@
     "localizacao": "Iomerê - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBJcmF0aWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1pcmF0aS1zYy1hYnJlLXByb2Nlc3NvLXNlbGV0aXZvLWNvbS12YWdhcy1wYXJhLW5pdmVpcy1mdW5kYW1lbnRhbC1tZWRpby1lLXN1cGVyaW9y",
+    "id": "UHJlZmVpdHVyYSBkZSBJcmF0aWh0dHBzOi8vd3d3LnBjaWNvbmN1cnNvcy5jb20uYnIvbm90aWNpYXMvcHJlZmVpdHVyYS1kZS1pcmF0aS1zYy1wcm9ycm9nYS1wcm9jZXNzby1zZWxldGl2by1jb20tcXVhdHJvLXZhZ2FzLWUtY2FkYXN0cm8tcmVzZXJ2YQ==",
     "orgao": "Prefeitura de Irati",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-irati-sc-abre-processo-seletivo-com-vagas-para-niveis-fundamental-medio-e-superior",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-irati-sc-prorroga-processo-seletivo-com-quatro-vagas-e-cadastro-reserva",
     "categoria": "Administrativo",
     "uf": "PR",
     "cidade": "Irati",
@@ -3385,7 +3520,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "31/12/2026",
+    "data_encerramento": "11/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Irati - PR"
   },
@@ -3570,9 +3705,9 @@
     "localizacao": "Maravilha - PR"
   },
   {
-    "id": "UHJlZmVpdHVyYSBkZSBQb250ZSBBbHRhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXBvbnRlLWFsdGEtc2MtYWJyZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLXByb2Zlc3NvcmVzLWNvbS1zYWxhcmlvcy1kZS0zODQy",
+    "id": "UHJlZmVpdHVyYSBkZSBQb250ZSBBbHRhaHR0cHM6Ly93d3cucGNpY29uY3Vyc29zLmNvbS5ici9ub3RpY2lhcy9wcmVmZWl0dXJhLWRlLXBvbnRlLWFsdGEtc2MtcHJvcnJvZ2EtaW5zY3JpY29lcy1kZS1wcm9jZXNzby1zZWxldGl2by1wYXJhLXByb2Zlc3NvcmVz",
     "orgao": "Prefeitura de Ponte Alta",
-    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-alta-sc-abre-processo-seletivo-para-professores-com-salarios-de-3842",
+    "link": "https://www.pciconcursos.com.br/noticias/prefeitura-de-ponte-alta-sc-prorroga-inscricoes-de-processo-seletivo-para-professores",
     "categoria": "Administrativo",
     "uf": "PR",
     "cidade": "Ponte Alta",
@@ -3580,7 +3715,7 @@
     "is_curitiba": false,
     "nivel": "Médio / Superior",
     "data_abertura": "Ver edital",
-    "data_encerramento": "07/01/2027",
+    "data_encerramento": "15/01/2027",
     "status": "Inscrições abertas",
     "localizacao": "Ponte Alta - PR"
   },
